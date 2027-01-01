@@ -158,7 +158,19 @@ enum WindowAction: Int, Codable {
          freeformOne = 148,
          freeformTwo = 149,
          freeformThree = 150,
-         freeformFour = 151
+         freeformFour = 151,
+         saveLayoutOne = 152,
+         restoreLayoutOne = 153,
+         saveLayoutTwo = 154,
+         restoreLayoutTwo = 155,
+         saveLayoutThree = 156,
+         restoreLayoutThree = 157,
+         stashLeft = 158,
+         stashRight = 159,
+         stashTop = 160,
+         stashBottom = 161,
+         unstash = 162,
+         fillRemaining = 163
 
     // Order matters here - it's used in the menu
     static let active = [leftHalf, rightHalf, centerHalf, topHalf, bottomHalf,
@@ -197,7 +209,9 @@ enum WindowAction: Int, Codable {
                          displayOne, displayTwo, displayThree, displayFour, displayFive,
                          displaySix, displaySeven, displayEight, displayNine,
                          cycleStackedWindows, cycleStackedWindowsBackward,
-                         freeformOne, freeformTwo, freeformThree, freeformFour
+                         freeformOne, freeformTwo, freeformThree, freeformFour,
+                         saveLayoutOne, restoreLayoutOne, saveLayoutTwo, restoreLayoutTwo, saveLayoutThree, restoreLayoutThree,
+                         stashLeft, stashRight, stashTop, stashBottom, unstash, fillRemaining
     ]
 
     func post() {
@@ -224,7 +238,7 @@ enum WindowAction: Int, Codable {
     // Determines where separators should be used in the menu
     var firstInGroup: Bool {
         switch self {
-        case .leftHalf, .topLeft, .firstThird, .maximize, .almostMaximize, .nextDisplay, .moveLeft, .firstFourth, .topLeftSixth, .topLeftEighth, .topLeftNinth, .topLeftTwelfth, .topLeftSixteenth, .tileRows:
+        case .leftHalf, .topLeft, .firstThird, .maximize, .almostMaximize, .nextDisplay, .moveLeft, .firstFourth, .topLeftSixth, .topLeftEighth, .topLeftNinth, .topLeftTwelfth, .topLeftSixteenth, .tileRows, .saveLayoutOne:
             return true
         default:
             return false
@@ -342,6 +356,18 @@ enum WindowAction: Int, Codable {
         case .freeformTwo: return "freeformTwo"
         case .freeformThree: return "freeformThree"
         case .freeformFour: return "freeformFour"
+        case .saveLayoutOne: return "saveLayoutOne"
+        case .restoreLayoutOne: return "restoreLayoutOne"
+        case .saveLayoutTwo: return "saveLayoutTwo"
+        case .restoreLayoutTwo: return "restoreLayoutTwo"
+        case .saveLayoutThree: return "saveLayoutThree"
+        case .restoreLayoutThree: return "restoreLayoutThree"
+        case .stashLeft: return "stashLeft"
+        case .stashRight: return "stashRight"
+        case .stashTop: return "stashTop"
+        case .stashBottom: return "stashBottom"
+        case .unstash: return "unstash"
+        case .fillRemaining: return "fillRemaining"
         case .cascadeAll: return "cascadeAll"
         case .leftTodo: return "leftTodo"
         case .rightTodo: return "rightTodo"
@@ -587,6 +613,30 @@ enum WindowAction: Int, Codable {
             String(localized: "Freeform 3")
         case .freeformFour:
             String(localized: "Freeform 4")
+        case .saveLayoutOne:
+            String(localized: "Save Layout 1")
+        case .restoreLayoutOne:
+            String(localized: "Restore Layout 1")
+        case .saveLayoutTwo:
+            String(localized: "Save Layout 2")
+        case .restoreLayoutTwo:
+            String(localized: "Restore Layout 2")
+        case .saveLayoutThree:
+            String(localized: "Save Layout 3")
+        case .restoreLayoutThree:
+            String(localized: "Restore Layout 3")
+        case .stashLeft:
+            String(localized: "Stash Left")
+        case .stashRight:
+            String(localized: "Stash Right")
+        case .stashTop:
+            String(localized: "Stash Top")
+        case .stashBottom:
+            String(localized: "Stash Bottom")
+        case .unstash:
+            String(localized: "Unstash Window")
+        case .fillRemaining:
+            String(localized: "Fill Remaining Space")
         case .largerWidth:
             String(localized: "Larger Width")
         case .smallerWidth:
@@ -709,6 +759,8 @@ enum WindowAction: Int, Codable {
         switch self {
         case .restore, .previousDisplay, .nextDisplay, .moveUp, .moveDown, .moveLeft, .moveRight, .specified, .reverseAll, .tileAll, .tileRows, .tileColumns, .cascadeAll, .larger, .smaller, .largerWidth, .smallerWidth, .cascadeActiveApp, .tileActiveApp,
             .cycleStackedWindows, .cycleStackedWindowsBackward, .stackAll, .freeformOne, .freeformTwo, .freeformThree, .freeformFour,
+            .saveLayoutOne, .restoreLayoutOne, .saveLayoutTwo, .restoreLayoutTwo, .saveLayoutThree, .restoreLayoutThree,
+            .stashLeft, .stashRight, .stashTop, .stashBottom, .unstash, .fillRemaining,
             .firstVerticalEighth, .secondVerticalEighth, .thirdVerticalEighth, .fourthVerticalEighth,
             .fifthVerticalEighth, .sixthVerticalEighth, .seventhVerticalEighth, .lastVerticalEighth,
             .firstVerticalSixth, .secondVerticalSixth, .thirdVerticalSixth,
@@ -871,6 +923,9 @@ enum WindowAction: Int, Codable {
         case .tileRows: return NSImage(imageLiteralResourceName: "tileRowsTemplate")
         case .tileColumns: return NSImage(imageLiteralResourceName: "tileColumnsTemplate")
         case .cycleStackedWindows, .cycleStackedWindowsBackward, .stackAll: return NSImage()
+        case .saveLayoutOne, .restoreLayoutOne, .saveLayoutTwo, .restoreLayoutTwo, .saveLayoutThree, .restoreLayoutThree,
+             .stashLeft, .stashRight, .stashTop, .stashBottom, .unstash, .fillRemaining:
+            return NSImage()
         case .cascadeAll: return NSImage()
         case .leftTodo: return NSImage()
         case .rightTodo: return NSImage()
@@ -980,6 +1035,8 @@ enum WindowAction: Int, Codable {
             return Defaults.applyGapsToMaximizeHeight.userDisabled ? .none : .vertical;
         case .almostMaximize, .previousDisplay, .nextDisplay, .larger, .smaller, .largerWidth, .smallerWidth, .largerHeight, .smallerHeight, .center, .centerProminently, .restore, .specified, .reverseAll, .tileAll, .tileRows, .tileColumns, .cascadeAll, .cascadeActiveApp, .tileActiveApp,
              .cycleStackedWindows, .cycleStackedWindowsBackward, .stackAll, .freeformOne, .freeformTwo, .freeformThree, .freeformFour,
+             .saveLayoutOne, .restoreLayoutOne, .saveLayoutTwo, .restoreLayoutTwo, .saveLayoutThree, .restoreLayoutThree,
+             .stashLeft, .stashRight, .stashTop, .stashBottom, .unstash, .fillRemaining,
              .displayOne, .displayTwo, .displayThree, .displayFour, .displayFive,
              .displaySix, .displaySeven, .displayEight, .displayNine:
             return .none
@@ -1001,7 +1058,9 @@ enum WindowAction: Int, Codable {
              .reverseAll, .tileAll, .tileRows, .tileColumns, .cascadeAll, .cascadeActiveApp, .tileActiveApp,
              .cycleStackedWindows, .cycleStackedWindowsBackward, .stackAll,
              .leftTodo, .rightTodo,
-             .specified, .freeformOne, .freeformTwo, .freeformThree, .freeformFour:
+             .specified, .freeformOne, .freeformTwo, .freeformThree, .freeformFour,
+             .saveLayoutOne, .restoreLayoutOne, .saveLayoutTwo, .restoreLayoutTwo, .saveLayoutThree, .restoreLayoutThree,
+             .stashLeft, .stashRight, .stashTop, .stashBottom, .unstash, .fillRemaining:
             return false
         default:
             return true

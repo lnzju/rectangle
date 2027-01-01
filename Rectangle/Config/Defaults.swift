@@ -111,6 +111,12 @@ class Defaults {
     static let freeformTwo = JSONDefault<FreeformRegion>(key: "freeformTwoRegion")
     static let freeformThree = JSONDefault<FreeformRegion>(key: "freeformThreeRegion")
     static let freeformFour = JSONDefault<FreeformRegion>(key: "freeformFourRegion")
+    static let layoutOne = JSONDefault<SavedLayout>(key: "savedLayoutOne")
+    static let layoutTwo = JSONDefault<SavedLayout>(key: "savedLayoutTwo")
+    static let layoutThree = JSONDefault<SavedLayout>(key: "savedLayoutThree")
+    static let restoreLayoutOnDisplayChange = BoolDefault(key: "restoreLayoutOnDisplayChange")
+    static let stashedWindows = JSONDefault<[StashRecord]>(key: "stashedWindows")
+    static let stashPeekSize = FloatDefault(key: "stashPeekSize", defaultValue: 12)
     static let horizontalSplitRatio = FloatDefault(key: "horizontalSplitRatio", defaultValue: 50)
     static let verticalSplitRatio = FloatDefault(key: "verticalSplitRatio", defaultValue: 50)
     static let moveCursorAcrossDisplays = OptionalBoolDefault(key: "moveCursorAcrossDisplays")
@@ -241,6 +247,12 @@ class Defaults {
         freeformTwo,
         freeformThree,
         freeformFour,
+        layoutOne,
+        layoutTwo,
+        layoutThree,
+        restoreLayoutOnDisplayChange,
+        stashedWindows,
+        stashPeekSize,
         horizontalSplitRatio,
         verticalSplitRatio,
         moveCursorAcrossDisplays,

@@ -733,6 +733,20 @@ To disable double-click window title bar only for specific bundle ids (in exampl
 defaults write com.knollsoft.Rectangle doubleClickTitleBarIgnoredApps -string "[\"com.microsoft.Outlook\"]"
 ```
 
+## Change the stashed-window peek
+
+A stashed window leaves this many points visible at the screen edge. The default is 12.
+
+```bash
+defaults write com.knollsoft.Rectangle stashPeekSize -float 12
+```
+
+Restore the most recently restored layout after a display is connected or disconnected:
+
+```bash
+defaults write com.knollsoft.Rectangle restoreLayoutOnDisplayChange -bool true
+```
+
 ## Apply an action to every new window
 
 Rectangle can run one of its window actions on each window an application opens, for example to maximize new windows. The value takes the same names as the `rectangle://execute-action` URLs listed in the [README](https://github.com/rxhanson/Rectangle#execute-an-action-by-url), such as `maximize`, `almost-maximize`, `center` or `left-half`. Actions that arrange several windows (`tile-all`, `cascade-all`, `cascade-active-app` and the like), the display moves (`next-display`, `previous-display`, `display-one` and so on) and `restore` are not accepted:

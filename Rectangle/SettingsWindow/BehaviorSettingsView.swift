@@ -232,6 +232,46 @@ struct BehaviorSettingsView: View {
                 }
             }
 
+            // MARK: - Layouts and Stash
+            Section {
+                CustomDisclosureGroup {
+                    VStack(alignment: .leading, spacing: 12) {
+                        Divider()
+                        Text("Save the current windows into a layout, then restore that layout later. Restore matches open windows by app and title.")
+                            .font(.caption)
+                            .foregroundColor(.secondary)
+                        ForEach(LayoutSlot.allCases, id: \.rawValue) { slot in
+                            HStack {
+                                Text("Save layout \(slot.rawValue)")
+                                Spacer()
+                                windowActionShortcutView(slot.saveAction)
+                            }
+                            HStack {
+                                Text("Restore layout \(slot.rawValue)")
+                                Spacer()
+                                windowActionShortcutView(slot.restoreAction)
+                            }
+                        }
+                        Toggle("Restore the last layout when displays change", isOn: $viewModel.restoreLayoutOnDisplayChange)
+                        Divider()
+                        Text("Stash hides the focused window at a screen edge, leaving a small strip. Move the pointer onto that strip to bring the window back, and move it away to hide it again. Repeating the same stash shortcut also brings the window back.")
+                            .font(.caption)
+                            .foregroundColor(.secondary)
+                        ForEach([WindowAction.stashLeft, .stashRight, .stashTop, .stashBottom, .unstash, .fillRemaining], id: \.rawValue) { action in
+                            HStack {
+                                Text(action.displayName ?? action.name)
+                                Spacer()
+                                windowActionShortcutView(action)
+                            }
+                        }
+                    }
+                    .padding(.top, 4)
+                    .padding(.leading, 12)
+                } label: {
+                    Label("Layouts and Stash", systemImage: "rectangle.3.group")
+                }
+            }
+
             // MARK: - Side Split Ratios
             Section {
                 CustomDisclosureGroup {

@@ -406,6 +406,8 @@ class ShortcutsViewController: NSViewController {
         
         var extraCategories: [ShortcutCategory] = [
             ShortcutCategory(actions: [.tileRows, .tileColumns]),
+            ShortcutCategory(actions: [.saveLayoutOne, .restoreLayoutOne, .saveLayoutTwo, .restoreLayoutTwo, .saveLayoutThree, .restoreLayoutThree]),
+            ShortcutCategory(actions: [.stashLeft, .stashRight, .stashTop, .stashBottom, .unstash, .fillRemaining]),
             ShortcutCategory(actions: [.largerWidth, .smallerWidth]),
             ShortcutCategory(actions: [.topVerticalThird, .middleVerticalThird, .bottomVerticalThird, .topVerticalTwoThirds, .bottomVerticalTwoThirds]),
             ShortcutCategory(actions: [.firstVerticalSixth, .secondVerticalSixth, .thirdVerticalSixth, .fourthVerticalSixth, .fifthVerticalSixth, .lastVerticalSixth]),

@@ -58,6 +58,27 @@ class MultiWindowManager {
                 stackAllWindowsOnScreen(windowElement: target)
             }
             return true
+        case .saveLayoutOne, .saveLayoutTwo, .saveLayoutThree:
+            if let slot = LayoutSlot.slot(saving: parameters.action) {
+                LayoutManager.save(slot)
+            }
+            return true
+        case .restoreLayoutOne, .restoreLayoutTwo, .restoreLayoutThree:
+            if let slot = LayoutSlot.slot(restoring: parameters.action) {
+                LayoutManager.restore(slot)
+            }
+            return true
+        case .stashLeft, .stashRight, .stashTop, .stashBottom:
+            if let edge = StashEdge.edge(for: parameters.action) {
+                StashManager.stash(edge, windowElement: parameters.windowElement)
+            }
+            return true
+        case .unstash:
+            StashManager.unstash(windowElement: parameters.windowElement)
+            return true
+        case .fillRemaining:
+            FillRemainingManager.execute(windowElement: parameters.windowElement)
+            return true
         default:
             return false
         }
