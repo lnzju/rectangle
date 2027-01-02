@@ -49,8 +49,8 @@ enum AppControlAccess {
     static func showNotAllowedAlert(for app: NSRunningApplication) {
         let appName = app.localizedName ?? app.bundleIdentifier ?? ""
         let alert = NSAlert()
-        alert.messageText = String(localized: "Rectangle isn't allowed to control \(appName)")
-        alert.informativeText = String(localized: "In the System & App Protection Override setting, allow Rectangle to control \(appName)")
+        alert.messageText = String(localized: "Sill isn't allowed to control \(appName)")
+        alert.informativeText = String(localized: "In the System & App Protection Override setting, allow Sill to control \(appName)")
         alert.alertStyle = .warning
         alert.addButton(withTitle: String(localized: "Open System Settings"))
         alert.addButton(withTitle: String(localized: "Cancel"))

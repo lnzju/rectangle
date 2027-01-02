@@ -200,13 +200,13 @@
         }
       }
     },
-    "“Override System Protections” would let Rectangle control the windows of all your apps." : {
+    "“Override System Protections” would let Sill control the windows of all your apps." : {
       "comment" : "A note after the macOS 27.3+ System & App Protection Override steps.",
       "localizations" : {
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "如果选择“覆盖系统保护”，Rectangle 将可以控制您所有应用的窗口。"
+            "value" : "如果选择“覆盖系统保护”，Sill 将可以控制您所有应用的窗口。"
           }
         }
       }
@@ -983,7 +983,7 @@
         }
       }
     },
-    "2. In the Rectangle menu, select\n\"Use [Application] as Todo App\"" : {
+    "2. In the Sill menu, select\n\"Use [Application] as Todo App\"" : {
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -995,384 +995,384 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Al menú Rectangle, selecciona\n\"Utilitza [Application] com a app Todo\""
+            "value" : "2. Al menú Sill, selecciona\n\"Utilitza [Application] com a app Todo\""
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Al menú Rectangle, selecciona\n\"Utilitza [Application] com a app Todo\""
+            "value" : "2. Al menú Sill, selecciona\n\"Utilitza [Application] com a app Todo\""
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. V Rectangle menu, zvolte\n\"Vybrat [Application] jako Todo aplikaci\""
+            "value" : "2. V Sill menu, zvolte\n\"Vybrat [Application] jako Todo aplikaci\""
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Wähle \n\"Verwende [Application] als To-do-Anwendung\" im Rectangle-Menü."
+            "value" : "2. Wähle \n\"Verwende [Application] als To-do-Anwendung\" im Sill-Menü."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. In the Rectangle menu, select\n\"Use [Application] as Todo App\""
+            "value" : "2. In the Sill menu, select\n\"Use [Application] as Todo App\""
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. En el menú de Rectangle, selecciona\n\"Usar [Aplicación] como aplicación 'Todo'\""
+            "value" : "2. En el menú de Sill, selecciona\n\"Usar [Aplicación] como aplicación 'Todo'\""
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. En el menú de Rectangle, selecciona\n\"Usar [Aplicación] como aplicación 'Todo'\""
+            "value" : "2. En el menú de Sill, selecciona\n\"Usar [Aplicación] como aplicación 'Todo'\""
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. در منوی Rectangle، گزینهٔ\n«استفاده از [برنامه] به‌عنوان برنامهٔ Todo» را انتخاب کنید"
+            "value" : "2. در منوی Sill، گزینهٔ\n«استفاده از [برنامه] به‌عنوان برنامهٔ Todo» را انتخاب کنید"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Dans le menu de Rectangle, sélectionner\n« Utiliser [Application] comme App Todo »"
+            "value" : "2. Dans le menu de Sill, sélectionner\n« Utiliser [Application] comme App Todo »"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Rectangle मेन्यू में चुनें\n\"[ऐप्लिकेशन] को टूडू ऐप के रूप में उपयोग करें\""
+            "value" : "2. Sill मेन्यू में चुनें\n\"[ऐप्लिकेशन] को टूडू ऐप के रूप में उपयोग करें\""
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Di Menu Rectangle, pilih\n\"Gunakan [Application] sebagai Aplikasi Todo\""
+            "value" : "2. Di Menu Sill, pilih\n\"Gunakan [Application] sebagai Aplikasi Todo\""
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Nel menu di Rectangle, seleziona \n\"Usa [Applicazione] come applicazione in evidenza\""
+            "value" : "2. Nel menu di Sill, seleziona \n\"Usa [Applicazione] come applicazione in evidenza\""
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Rectangleのメニューにある\n\"[アプリケーション名]をTodoアプリとして使う\"を選択します"
+            "value" : "2. Sillのメニューにある\n\"[アプリケーション名]をTodoアプリとして使う\"を選択します"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Rectangle 메뉴에서, \n\"[Application]을 Todo 앱으로 사용\" 메뉴를 클릭합니다"
+            "value" : "2. Sill 메뉴에서, \n\"[Application]을 Todo 앱으로 사용\" 메뉴를 클릭합니다"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "„Rectangle“ meniu pasirinkite „Naudoti [Programą] kaip Todo programą“"
+            "value" : "„Sill“ meniu pasirinkite „Naudoti [Programą] kaip Todo programą“"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. I Rectangle-menyen: velg\n\"Bruk [Program] som Gjøreliste-program\""
+            "value" : "2. I Sill-menyen: velg\n\"Bruk [Program] som Gjøreliste-program\""
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. In the Rectangle menu, select\n\"Use [Application] as Todo App\""
+            "value" : "2. In the Sill menu, select\n\"Use [Application] as Todo App\""
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. I Rectangle-menyen: vel\n\"Bruk [Program] som Gjereliste-program\""
+            "value" : "2. I Sill-menyen: vel\n\"Bruk [Program] som Gjereliste-program\""
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. In the Rectangle menu, select\n\"Use [Application] as Todo App\""
+            "value" : "2. In the Sill menu, select\n\"Use [Application] as Todo App\""
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. No menu do Rectangle, selecione\n\"Usar [app] como app de tarefas\""
+            "value" : "2. No menu do Sill, selecione\n\"Usar [app] como app de tarefas\""
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. In the Rectangle menu, select\n\"Use [Application] as Todo App\""
+            "value" : "2. In the Sill menu, select\n\"Use [Application] as Todo App\""
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. În meniul Rectangle, selectează\n\"Folosește [Application] ca și Todo App\""
+            "value" : "2. În meniul Sill, selectează\n\"Folosește [Application] ca și Todo App\""
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. В меню Rectangle выберите\n«Использовать [Приложение] как список дел»"
+            "value" : "2. В меню Sill выберите\n«Использовать [Приложение] как список дел»"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. V Rectangle menu, zvoľ\n\"Použiť [Aplikácia] ako Todo aplikáciu\""
+            "value" : "2. V Sill menu, zvoľ\n\"Použiť [Aplikácia] ako Todo aplikáciu\""
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. I Rectangle-menyn, välj\n\"Använd [Applikation] som Att göra-app\""
+            "value" : "2. I Sill-menyn, välj\n\"Använd [Applikation] som Att göra-app\""
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Rectangle menüsünde \n\"[Uygulama Adı]nı Todo App olarak kullan\" seçeneğini seçin"
+            "value" : "2. Sill menüsünde \n\"[Uygulama Adı]nı Todo App olarak kullan\" seçeneğini seçin"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. У меню Rectangle виберіть\n«Використовувати [Програма] як список справ»"
+            "value" : "2. У меню Sill виберіть\n«Використовувати [Програма] як список справ»"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Trên menu của Rectangle, chọn\n\"Sử dụng [Ứng dụng] làm ứng dụng Todo\""
+            "value" : "2. Trên menu của Sill, chọn\n\"Sử dụng [Ứng dụng] làm ứng dụng Todo\""
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "⒉在 Rectangle 菜单中，选择\n“使用［应用］作为待办应用”"
+            "value" : "⒉在 Sill 菜单中，选择\n“使用［应用］作为待办应用”"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "⒉ 在 Rectangle 選單中，選擇\n「使用［應用程式］作為待辦應用程式」"
+            "value" : "⒉ 在 Sill 選單中，選擇\n「使用［應用程式］作為待辦應用程式」"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "⒉在Rectangle選單中，選擇\n「使用［應用程式］作為待辦應用」"
+            "value" : "⒉在Sill選單中，選擇\n「使用［應用程式］作為待辦應用」"
           }
         }
       }
     },
-    "3. In the Rectangle menu, enable Todo Mode." : {
+    "3. In the Sill menu, enable Todo Mode." : {
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. في قائمة Rectangle ، قم بتمكين Todo Mode"
+            "value" : "3. في قائمة Sill ، قم بتمكين Todo Mode"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Al menú Rectangle, habilita el mode Todo."
+            "value" : "3. Al menú Sill, habilita el mode Todo."
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Al menú Rectangle, habilita el mode Todo."
+            "value" : "3. Al menú Sill, habilita el mode Todo."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Zapněte Todo mód v Rectangle menu."
+            "value" : "3. Zapněte Todo mód v Sill menu."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Aktiviere den To-do-Modus im Rectangle-Menü."
+            "value" : "3. Aktiviere den To-do-Modus im Sill-Menü."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. In the Rectangle menu, enable Todo Mode."
+            "value" : "3. In the Sill menu, enable Todo Mode."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. En el menú de Rectangle, activa el modo Todo."
+            "value" : "3. En el menú de Sill, activa el modo Todo."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. En el menú de Rectangle, activa el modo Todo."
+            "value" : "3. En el menú de Sill, activa el modo Todo."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. در منوی Rectangle، حالت Todo را فعال کنید."
+            "value" : "3. در منوی Sill، حالت Todo را فعال کنید."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Dans le menu de Rectangle, activer le mode Todo."
+            "value" : "3. Dans le menu de Sill, activer le mode Todo."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Rectangle मेन्यू में टूडू मोड सक्षम करें।"
+            "value" : "3. Sill मेन्यू में टूडू मोड सक्षम करें।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Di Menu Rectangle, Aktifkan mode Todo."
+            "value" : "3. Di Menu Sill, Aktifkan mode Todo."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Nel menu di Rectangle, attiva modalità In evidenza"
+            "value" : "3. Nel menu di Sill, attiva modalità In evidenza"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. RectangleのメニューからTodoモードを有効にします。"
+            "value" : "3. SillのメニューからTodoモードを有効にします。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Rectangle 메뉴에서, Todo 모드를 켭니다"
+            "value" : "3. Sill 메뉴에서, Todo 모드를 켭니다"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. „Rectangle“ meniu įjunkite Todo režimą."
+            "value" : "3. „Sill“ meniu įjunkite Todo režimą."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. I Rectangle-menyen: aktiver Gjøreliste-modus."
+            "value" : "3. I Sill-menyen: aktiver Gjøreliste-modus."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. In the Rectangle menu, enable Todo Mode."
+            "value" : "3. In the Sill menu, enable Todo Mode."
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. I Rectangle-menyen: aktiver Gjereliste-modus."
+            "value" : "3. I Sill-menyen: aktiver Gjereliste-modus."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. In the Rectangle menu, enable Todo Mode."
+            "value" : "3. In the Sill menu, enable Todo Mode."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. No menu do Rectangle, ative o Modo Tarefas."
+            "value" : "3. No menu do Sill, ative o Modo Tarefas."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. In the Rectangle menu, enable Todo Mode."
+            "value" : "3. In the Sill menu, enable Todo Mode."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Activează modul Todo în meniul Rectangle."
+            "value" : "3. Activează modul Todo în meniul Sill."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. В меню Rectangle выберите «Включить режим списка дел»."
+            "value" : "3. В меню Sill выберите «Включить режим списка дел»."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Zapni Todo režim v Rectangle menu."
+            "value" : "3. Zapni Todo režim v Sill menu."
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. I Rectangle-menyn, aktivera Att göra-läge."
+            "value" : "3. I Sill-menyn, aktivera Att göra-läge."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Rectangle menüsünde,  Todo Modunu aktif edin."
+            "value" : "3. Sill menüsünde,  Todo Modunu aktif edin."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. У меню Rectangle виберіть «Увімкнути режим списку справ»."
+            "value" : "3. У меню Sill виберіть «Увімкнути режим списку справ»."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Trên menu của Rectangle, bật chế độ Todo."
+            "value" : "3. Trên menu của Sill, bật chế độ Todo."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "⒊在 Rectangle 菜单中，启用待办模式"
+            "value" : "⒊在 Sill 菜单中，启用待办模式"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "⒊ 在 Rectangle 選單中，啟用待辦模式。"
+            "value" : "⒊ 在 Sill 選單中，啟用待辦模式。"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "⒊在Rectangle選單中，啟用待辦模式。"
+            "value" : "⒊在Sill選單中，啟用待辦模式。"
           }
         }
       }
@@ -2013,7 +2013,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangleについて"
+            "value" : "Sillについて"
           }
         },
         "ko" : {
@@ -2025,7 +2025,7 @@
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apie Rectangle"
+            "value" : "Apie Sill"
           }
         },
         "nb" : {
@@ -2049,7 +2049,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Rectangle"
+            "value" : "O Sill"
           }
         },
         "pt-BR" : {
@@ -2126,7 +2126,7 @@
         }
       }
     },
-    "About Rectangle" : {
+    "About Sill" : {
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -2138,187 +2138,187 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quant a Rectangle"
+            "value" : "Quant a Sill"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quant a Rectangle"
+            "value" : "Quant a Sill"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O aplikaci Rectangle"
+            "value" : "O aplikaci Sill"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Über Rectangle"
+            "value" : "Über Sill"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "About Rectangle"
+            "value" : "About Sill"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Acerca de Rectangle"
+            "value" : "Acerca de Sill"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Acerca de Rectangle"
+            "value" : "Acerca de Sill"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "دربارهٔ Rectangle"
+            "value" : "دربارهٔ Sill"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "À propos de Rectangle"
+            "value" : "À propos de Sill"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle के बारे में"
+            "value" : "Sill के बारे में"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tentang Rectangle"
+            "value" : "Tentang Sill"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Informazioni su Rectangle"
+            "value" : "Informazioni su Sill"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangleについて"
+            "value" : "Sillについて"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 정보"
+            "value" : "Sill 정보"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apie Rectangle"
+            "value" : "Apie Sill"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Om Rectangle"
+            "value" : "Om Sill"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Over Rectangle"
+            "value" : "Over Sill"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Om Rectangle"
+            "value" : "Om Sill"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Rectangle"
+            "value" : "O Sill"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sobre o Rectangle"
+            "value" : "Sobre o Sill"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sobre o Rectangle"
+            "value" : "Sobre o Sill"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Despre Rectangle"
+            "value" : "Despre Sill"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "О приложении «Rectangle»"
+            "value" : "О приложении «Sill»"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O aplikácii Rectangle"
+            "value" : "O aplikácii Sill"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Om Rectangle"
+            "value" : "Om Sill"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle Hakkında"
+            "value" : "Sill Hakkında"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Про програму «Rectangle»"
+            "value" : "Про програму «Sill»"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Giới thiệu Rectangle"
+            "value" : "Giới thiệu Sill"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "关于 Rectangle"
+            "value" : "关于 Sill"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "關於 Rectangle"
+            "value" : "關於 Sill"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "關於Rectangle"
+            "value" : "關於Sill"
           }
         }
       }
@@ -2595,55 +2595,55 @@
         }
       }
     },
-    "After Rectangle maximizes or almost maximizes a window, executing the same action again moves the window back to its previous size and position." : {
+    "After Sill maximizes or almost maximizes a window, executing the same action again moves the window back to its previous size and position." : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "After Rectangle maximizes or almost maximizes a window, executing the same action again moves the window back to its previous size and position."
+            "value" : "After Sill maximizes or almost maximizes a window, executing the same action again moves the window back to its previous size and position."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Después de que Rectangle maximice o casi maximice una ventana, repetir la misma acción la devuelve a su tamaño y posición anteriores."
+            "value" : "Después de que Sill maximice o casi maximice una ventana, repetir la misma acción la devuelve a su tamaño y posición anteriores."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Después de que Rectangle maximice o casi maximice una ventana, repetir la misma acción la devuelve a su tamaño y posición anteriores."
+            "value" : "Después de que Sill maximice o casi maximice una ventana, repetir la misma acción la devuelve a su tamaño y posición anteriores."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "پس از اینکه Rectangle پنجره‌ای را بیشینه یا تقریباً بیشینه کرد، اجرای دوبارهٔ همان عمل پنجره را به اندازه و موقعیت قبلی‌اش بازمی‌گرداند."
+            "value" : "پس از اینکه Sill پنجره‌ای را بیشینه یا تقریباً بیشینه کرد، اجرای دوبارهٔ همان عمل پنجره را به اندازه و موقعیت قبلی‌اش بازمی‌گرداند."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle द्वारा किसी विंडो को मैक्सिमाइज़ या लगभग मैक्सिमाइज़ करने के बाद, वही क्रिया फिर से करने पर विंडो अपने पिछले आकार और स्थिति में लौट आती है।"
+            "value" : "Sill द्वारा किसी विंडो को मैक्सिमाइज़ या लगभग मैक्सिमाइज़ करने के बाद, वही क्रिया फिर से करने पर विंडो अपने पिछले आकार और स्थिति में लौट आती है।"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dopo che Rectangle ha massimizzato o quasi massimizzato una finestra, ripetere la stessa azione riporta la finestra alla dimensione e alla posizione precedenti."
+            "value" : "Dopo che Sill ha massimizzato o quasi massimizzato una finestra, ripetere la stessa azione riporta la finestra alla dimensione e alla posizione precedenti."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle でウインドウを最大化またはほぼ最大化したあと、同じ操作をもう一度実行すると前のサイズと位置に戻します。"
+            "value" : "Sill でウインドウを最大化またはほぼ最大化したあと、同じ操作をもう一度実行すると前のサイズと位置に戻します。"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Depois que o Rectangle maximiza ou quase maximiza uma janela, executar a mesma ação novamente devolve a janela ao tamanho e à posição anteriores."
+            "value" : "Depois que o Sill maximiza ou quase maximiza uma janela, executar a mesma ação novamente devolve a janela ao tamanho e à posição anteriores."
           }
         },
         "ru" : {
@@ -2655,7 +2655,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle bir pencereyi büyüttükten ya da neredeyse büyüttükten sonra aynı işlemi tekrar yapmak pencereyi önceki boyutuna ve konumuna geri getirir."
+            "value" : "Sill bir pencereyi büyüttükten ya da neredeyse büyüttükten sonra aynı işlemi tekrar yapmak pencereyi önceki boyutuna ve konumuna geri getirir."
           }
         },
         "uk" : {
@@ -2667,13 +2667,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 将窗口最大化或接近最大化后，再次执行同一操作会将窗口恢复到之前的大小和位置。"
+            "value" : "Sill 将窗口最大化或接近最大化后，再次执行同一操作会将窗口恢复到之前的大小和位置。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 將視窗放到最大或近乎放到最大後，再次執行相同的動作會將視窗復原至先前的大小與位置。"
+            "value" : "Sill 將視窗放到最大或近乎放到最大後，再次執行相同的動作會將視窗復原至先前的大小與位置。"
           }
         }
       }
@@ -2756,48 +2756,48 @@
         }
       }
     },
-    "Allow Rectangle URL action?" : {
+    "Allow Sill URL action?" : {
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "¿Permitir la acción de URL de Rectangle?"
+            "value" : "¿Permitir la acción de URL de Sill?"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "¿Permitir la acción de URL de Rectangle?"
+            "value" : "¿Permitir la acción de URL de Sill?"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "اجازهٔ اجرای فرمان URL به Rectangle داده شود؟"
+            "value" : "اجازهٔ اجرای فرمان URL به Sill داده شود؟"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle URL क्रिया की अनुमति दें?"
+            "value" : "Sill URL क्रिया की अनुमति दें?"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Consentire l'azione URL di Rectangle?"
+            "value" : "Consentire l'azione URL di Sill?"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle の URL アクションを許可しますか？"
+            "value" : "Sill の URL アクションを許可しますか？"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Permitir ação de URL do Rectangle?"
+            "value" : "Permitir ação de URL do Sill?"
           }
         },
         "ru" : {
@@ -2809,7 +2809,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle URL işlemine izin verilsin mi?"
+            "value" : "Sill URL işlemine izin verilsin mi?"
           }
         },
         "uk" : {
@@ -2821,13 +2821,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "允许 Rectangle 执行 URL 操作？"
+            "value" : "允许 Sill 执行 URL 操作？"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "是否允許 Rectangle 執行 URL 動作？"
+            "value" : "是否允許 Sill 執行 URL 動作？"
           }
         }
       }
@@ -3128,56 +3128,56 @@
         }
       }
     },
-    "An external source asked Rectangle to perform \"%@\" on app bundle id \"%@\". Allow?" : {
+    "An external source asked Sill to perform \"%@\" on app bundle id \"%@\". Allow?" : {
       "comment" : "The text in the alert that appears when the user is not currently using the app. The argument is the string “ignore-app” or the string “unignore-app”.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "An external source asked Rectangle to perform \"%1$@\" on app bundle id \"%2$@\". Allow?"
+            "value" : "An external source asked Sill to perform \"%1$@\" on app bundle id \"%2$@\". Allow?"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Una fuente externa ha pedido a Rectangle que ejecute \"%1$@\" en la app con identificador de paquete \"%2$@\". ¿Permitirlo?"
+            "value" : "Una fuente externa ha pedido a Sill que ejecute \"%1$@\" en la app con identificador de paquete \"%2$@\". ¿Permitirlo?"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Una fuente externa ha pedido a Rectangle que ejecute \"%1$@\" en la app con identificador de paquete \"%2$@\". ¿Permitirlo?"
+            "value" : "Una fuente externa ha pedido a Sill que ejecute \"%1$@\" en la app con identificador de paquete \"%2$@\". ¿Permitirlo?"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "یک منبع خارجی از Rectangle درخواست کرده است تا «%1$@» را روی شناسهٔ بستهٔ برنامهٔ «%2$@» اجرا کند. اجازه می‌دهید؟"
+            "value" : "یک منبع خارجی از Sill درخواست کرده است تا «%1$@» را روی شناسهٔ بستهٔ برنامهٔ «%2$@» اجرا کند. اجازه می‌دهید؟"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "एक बाहरी स्रोत ने Rectangle से ऐप बंडल आईडी \"%2$@\" पर \"%1$@\" करने को कहा है। अनुमति दें?"
+            "value" : "एक बाहरी स्रोत ने Sill से ऐप बंडल आईडी \"%2$@\" पर \"%1$@\" करने को कहा है। अनुमति दें?"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Una fonte esterna ha chiesto a Rectangle di eseguire \"%1$@\" sull'app con bundle id \"%2$@\". Consentire?"
+            "value" : "Una fonte esterna ha chiesto a Sill di eseguire \"%1$@\" sull'app con bundle id \"%2$@\". Consentire?"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "外部から Rectangle に対して、アプリ（バンドル ID: \"%2$@\"）で「%1$@」を実行するよう要求がありました。許可しますか？"
+            "value" : "外部から Sill に対して、アプリ（バンドル ID: \"%2$@\"）で「%1$@」を実行するよう要求がありました。許可しますか？"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uma fonte externa pediu ao Rectangle para executar \"%1$@\" no app com bundle ID \"%2$@\". Permitir?"
+            "value" : "Uma fonte externa pediu ao Sill para executar \"%1$@\" no app com bundle ID \"%2$@\". Permitir?"
           }
         },
         "ru" : {
@@ -3189,7 +3189,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Harici bir kaynak, Rectangle'dan \"%2$@\" paket kimlikli uygulamada \"%1$@\" işlemini yapmasını istedi. İzin verilsin mi?"
+            "value" : "Harici bir kaynak, Sill'dan \"%2$@\" paket kimlikli uygulamada \"%1$@\" işlemini yapmasını istedi. İzin verilsin mi?"
           }
         },
         "uk" : {
@@ -3201,13 +3201,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "外部来源请求 Rectangle 对包标识符为“%2$@”的应用执行“%1$@”操作。是否允许？"
+            "value" : "外部来源请求 Sill 对包标识符为“%2$@”的应用执行“%1$@”操作。是否允许？"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "外部來源請求 Rectangle 執行「%@」動作，目標應用程式的套件識別碼為「%@」。是否允許？"
+            "value" : "外部來源請求 Sill 執行「%@」動作，目標應用程式的套件識別碼為「%@」。是否允許？"
           }
         }
       }
@@ -3643,7 +3643,7 @@
         }
       }
     },
-    "Authorize Rectangle" : {
+    "Authorize Sill" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -3654,193 +3654,193 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autoritza Rectangle"
+            "value" : "Autoritza Sill"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autoritza Rectangle"
+            "value" : "Autoritza Sill"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autorizovat Rectangle"
+            "value" : "Autorizovat Sill"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle autorisieren"
+            "value" : "Sill autorisieren"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Authorize Rectangle"
+            "value" : "Authorize Sill"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Authorise Rectangle"
+            "value" : "Authorise Sill"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autorizar Rectangle"
+            "value" : "Autorizar Sill"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autorizar Rectangle"
+            "value" : "Autorizar Sill"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "تأیید مجوز Rectangle"
+            "value" : "تأیید مجوز Sill"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autoriser Rectangle"
+            "value" : "Autoriser Sill"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle को अधिकृत करें"
+            "value" : "Sill को अधिकृत करें"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Izinkan Rectangle"
+            "value" : "Izinkan Sill"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autorizza Rectangle"
+            "value" : "Autorizza Sill"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangleを許可"
+            "value" : "Sillを許可"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 승인"
+            "value" : "Sill 승인"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Suteikti Rectangle prieigą"
+            "value" : "Suteikti Sill prieigą"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autoriser Rectangle"
+            "value" : "Autoriser Sill"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle toestemming geven"
+            "value" : "Sill toestemming geven"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autoriser Rectangle"
+            "value" : "Autoriser Sill"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autoryzacja Rectangle"
+            "value" : "Autoryzacja Sill"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autorizar o Rectangle"
+            "value" : "Autorizar o Sill"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autorizar Rectangle"
+            "value" : "Autorizar Sill"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autorizare Rectangle"
+            "value" : "Autorizare Sill"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Разрешите доступ для Rectangle"
+            "value" : "Разрешите доступ для Sill"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Povoliť Rectangle"
+            "value" : "Povoliť Sill"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Auktorisera Rectangle"
+            "value" : "Auktorisera Sill"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle'ı Yetkilendir"
+            "value" : "Sill'ı Yetkilendir"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Надайте Rectangle доступ"
+            "value" : "Надайте Sill доступ"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cấp phép cho Rectangle"
+            "value" : "Cấp phép cho Sill"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "授权 Rectangle"
+            "value" : "授权 Sill"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "授權 Rectangle"
+            "value" : "授權 Sill"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "授權Rectangle"
+            "value" : "授權Sill"
           }
         }
       }
@@ -9559,13 +9559,13 @@
         }
       }
     },
-    "Click + to add the apps whose windows you want Rectangle to move and resize, then click Done." : {
+    "Click + to add the apps whose windows you want Sill to move and resize, then click Done." : {
       "comment" : "Step 3 in the macOS 27.3+ System & App Protection Override process.",
       "localizations" : {
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "点按 +，添加您希望由 Rectangle 移动窗口并调整窗口大小的应用，然后点按“完成”。"
+            "value" : "点按 +，添加您希望由 Sill 移动窗口并调整窗口大小的应用，然后点按“完成”。"
           }
         }
       }
@@ -9960,7 +9960,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS и Rectangle мешают друг другу"
+            "value" : "macOS и Sill мешают друг другу"
           }
         },
         "sk" : {
@@ -9978,7 +9978,7 @@
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS і Rectangle заважають одне одному"
+            "value" : "macOS і Sill заважають одне одному"
           }
         },
         "vi" : {
@@ -12845,109 +12845,109 @@
         }
       }
     },
-    "Disable in Rectangle" : {
+    "Disable in Sill" : {
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In Rectangle deaktivieren"
+            "value" : "In Sill deaktivieren"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Disable in Rectangle"
+            "value" : "Disable in Sill"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Desactivar en Rectangle"
+            "value" : "Desactivar en Sill"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Desactivar en Rectangle"
+            "value" : "Desactivar en Sill"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "غیرفعال‌سازی در Rectangle"
+            "value" : "غیرفعال‌سازی در Sill"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle में अक्षम करें"
+            "value" : "Sill में अक्षम करें"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Disattiva in Rectangle"
+            "value" : "Disattiva in Sill"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 側を無効化"
+            "value" : "Sill 側を無効化"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle의 기능 끄기"
+            "value" : "Sill의 기능 끄기"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Desativar no Rectangle"
+            "value" : "Desativar no Sill"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выключить в Rectangle"
+            "value" : "Выключить в Sill"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vypnúť v Rectangle"
+            "value" : "Vypnúť v Sill"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle'da kapat"
+            "value" : "Sill'da kapat"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вимкнути в Rectangle"
+            "value" : "Вимкнути в Sill"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vô hiệu hóa trong Rectangle"
+            "value" : "Vô hiệu hóa trong Sill"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Rectangle 中禁用"
+            "value" : "在 Sill 中禁用"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Rectangle 中停用"
+            "value" : "在 Sill 中停用"
           }
         }
       }
@@ -13727,67 +13727,67 @@
         }
       }
     },
-    "Drag to screen edge tiling is enabled in both Rectangle and macOS." : {
+    "Drag to screen edge tiling is enabled in both Sill and macOS." : {
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Das Ziehen zum Bildschirmrand für das Anordnen von Fenstern ist sowohl in Rectangle als auch in den macOS Systemeinstellungen aktiviert."
+            "value" : "Das Ziehen zum Bildschirmrand für das Anordnen von Fenstern ist sowohl in Sill als auch in den macOS Systemeinstellungen aktiviert."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Drag to screen edge tiling is enabled in both Rectangle and macOS."
+            "value" : "Drag to screen edge tiling is enabled in both Sill and macOS."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El mosaico al arrastrar al borde de la pantalla está activado tanto en Rectangle como en macOS."
+            "value" : "El mosaico al arrastrar al borde de la pantalla está activado tanto en Sill como en macOS."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El mosaico al arrastrar al borde de la pantalla está activado tanto en Rectangle como en macOS."
+            "value" : "El mosaico al arrastrar al borde de la pantalla está activado tanto en Sill como en macOS."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "چیدمان کاشی‌وار با کشیدن به لبهٔ نمایشگر در هر دو برنامهٔ Rectangle و macOS فعال است."
+            "value" : "چیدمان کاشی‌وار با کشیدن به لبهٔ نمایشگر در هر دو برنامهٔ Sill و macOS فعال است."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "स्क्रीन के किनारे पर ड्रैग करके टाइलिंग Rectangle और macOS दोनों में सक्षम है।"
+            "value" : "स्क्रीन के किनारे पर ड्रैग करके टाइलिंग Sill और macOS दोनों में सक्षम है।"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L'affiancamento trascinando sul bordo dello schermo è attivo sia in Rectangle sia in macOS."
+            "value" : "L'affiancamento trascinando sul bordo dello schermo è attivo sia in Sill sia in macOS."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\"画面の端にドラッグしてタイル表示\"が、Rectangle と macOS の両方で有効になっています。"
+            "value" : "\"画面の端にドラッグしてタイル表示\"が、Sill と macOS の両方で有効になっています。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "화면 가장자리로 드래그해 타일을 정렬하는 기능이 Rectangle과 macOS 설정에서 모두 켜져 있습니다."
+            "value" : "화면 가장자리로 드래그해 타일을 정렬하는 기능이 Sill과 macOS 설정에서 모두 켜져 있습니다."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A organização lado a lado ao arrastar para a borda da tela está ativada no Rectangle e no macOS."
+            "value" : "A organização lado a lado ao arrastar para a borda da tela está ativada no Sill e no macOS."
           }
         },
         "ru" : {
@@ -13799,13 +13799,13 @@
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Potiahnutie na okraj obrazovky je zapnuté v Rectangle aj macOS."
+            "value" : "Potiahnutie na okraj obrazovky je zapnuté v Sill aj macOS."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ekran kenarına sürükleyerek döşeme hem Rectangle'da hem macOS'ta açık."
+            "value" : "Ekran kenarına sürükleyerek döşeme hem Sill'da hem macOS'ta açık."
           }
         },
         "uk" : {
@@ -13817,19 +13817,19 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tính năng kéo để ghép cạnh màn hình được bật trong cả Rectangle và macOS."
+            "value" : "Tính năng kéo để ghép cạnh màn hình được bật trong cả Sill và macOS."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Rectangle 和 macOS 中都启用了拖移窗口至屏幕边缘实现平铺。"
+            "value" : "在 Sill 和 macOS 中都启用了拖移窗口至屏幕边缘实现平铺。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 和 macOS 都已啟用拖移視窗至螢幕邊緣來並排視窗的功能。"
+            "value" : "Sill 和 macOS 都已啟用拖移視窗至螢幕邊緣來並排視窗的功能。"
           }
         }
       }
@@ -14126,246 +14126,246 @@
         }
       }
     },
-    "Enable Rectangle in System Settings → Privacy & Security → Screen & System Audio Recording." : {
-      "comment" : "Alert text for enabling Screen Recording for Rectangle.",
+    "Enable Sill in System Settings → Privacy & Security → Screen & System Audio Recording." : {
+      "comment" : "Alert text for enabling Screen Recording for Sill.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Activa Rectangle en Ajustes del Sistema → Privacidad y seguridad → Grabación de pantalla y audio del sistema."
+            "value" : "Activa Sill en Ajustes del Sistema → Privacidad y seguridad → Grabación de pantalla y audio del sistema."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle'ı Sistem Ayarları → Gizlilik ve Güvenlik → Ekran ve Sistem Sesi Kaydı bölümünde etkinleştirin."
+            "value" : "Sill'ı Sistem Ayarları → Gizlilik ve Güvenlik → Ekran ve Sistem Sesi Kaydı bölümünde etkinleştirin."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "请在“系统设置”→“隐私与安全性”→“录屏与系统录音”中启用 Rectangle。"
+            "value" : "请在“系统设置”→“隐私与安全性”→“录屏与系统录音”中启用 Sill。"
           }
         }
       }
     },
-    "Enable Rectangle.app" : {
+    "Enable Sill.app" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "تحقق من Rectangle.app"
+            "value" : "تحقق من Sill.app"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Comprova Rectangle.app"
+            "value" : "Comprova Sill.app"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Comprova Rectangle.app"
+            "value" : "Comprova Sill.app"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zkontrolovat Rectangle.app"
+            "value" : "Zkontrolovat Sill.app"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle.app prüfen"
+            "value" : "Sill.app prüfen"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Enable Rectangle.app"
+            "value" : "Enable Sill.app"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Activa Rectangle.app"
+            "value" : "Activa Sill.app"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Activa Rectangle.app"
+            "value" : "Activa Sill.app"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "فعال‌سازی Rectangle.app"
+            "value" : "فعال‌سازی Sill.app"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vérifier Rectangle.app"
+            "value" : "Vérifier Sill.app"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle.app सक्षम करें"
+            "value" : "Sill.app सक्षम करें"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Periksa Rectangle.app"
+            "value" : "Periksa Sill.app"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Controlla Rectangle.app"
+            "value" : "Controlla Sill.app"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle.appを確認してください"
+            "value" : "Sill.appを確認してください"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle.app 확인하기"
+            "value" : "Sill.app 확인하기"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Patikrinkite failą Rectangle.app."
+            "value" : "Patikrinkite failą Sill.app."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sjekk Rectangle.app"
+            "value" : "Sjekk Sill.app"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Controleer Rectangle.app"
+            "value" : "Controleer Sill.app"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sjekk Rectangle.app"
+            "value" : "Sjekk Sill.app"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sprawdź Rectangle.app."
+            "value" : "Sprawdź Sill.app."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ative o Rectangle.app"
+            "value" : "Ative o Sill.app"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verificar Rectangle.app"
+            "value" : "Verificar Sill.app"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verifică Rectangle.app"
+            "value" : "Verifică Sill.app"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Включите Rectangle.app в списке"
+            "value" : "Включите Sill.app в списке"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skontrolovať Rectangle.app"
+            "value" : "Skontrolovať Sill.app"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kontrollera Rectangle.app"
+            "value" : "Kontrollera Sill.app"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle.app'ı işaretleyerek izin verin"
+            "value" : "Sill.app'ı işaretleyerek izin verin"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Увімкніть Rectangle.app у списку"
+            "value" : "Увімкніть Sill.app у списку"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bật Rectangle.app"
+            "value" : "Bật Sill.app"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "启用 Rectangle.app"
+            "value" : "启用 Sill.app"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "啟用 Rectangle.app"
+            "value" : "啟用 Sill.app"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "啟用Rectangle.app"
+            "value" : "啟用Sill.app"
           }
         }
       }
     },
-    "Enable Screen Recording for Rectangle" : {
-      "comment" : "Alert title when the user has denied access to Screen Recording for Rectangle.",
+    "Enable Screen Recording for Sill" : {
+      "comment" : "Alert title when the user has denied access to Screen Recording for Sill.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Activa la grabación de pantalla para Rectangle"
+            "value" : "Activa la grabación de pantalla para Sill"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle için Ekran Kaydını Etkinleştir"
+            "value" : "Sill için Ekran Kaydını Etkinleştir"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "为 Rectangle 启用录屏权限"
+            "value" : "为 Sill 启用录屏权限"
           }
         }
       }
@@ -20181,7 +20181,7 @@
         }
       }
     },
-    "Hide Rectangle" : {
+    "Hide Sill" : {
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -20193,187 +20193,187 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Amaga Rectangle"
+            "value" : "Amaga Sill"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Amaga Rectangle"
+            "value" : "Amaga Sill"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skrýt Rectangle"
+            "value" : "Skrýt Sill"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle ausblenden"
+            "value" : "Sill ausblenden"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hide Rectangle"
+            "value" : "Hide Sill"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ocultar Rectangle"
+            "value" : "Ocultar Sill"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ocultar Rectangle"
+            "value" : "Ocultar Sill"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "پنهان کردن Rectangle"
+            "value" : "پنهان کردن Sill"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Masquer Rectangle"
+            "value" : "Masquer Sill"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle छिपाएँ"
+            "value" : "Sill छिपाएँ"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sembunyikan Rectangle"
+            "value" : "Sembunyikan Sill"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nascondi Rectangle"
+            "value" : "Nascondi Sill"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangleを非表示"
+            "value" : "Sillを非表示"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 가리기"
+            "value" : "Sill 가리기"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Slėpti Rectangle"
+            "value" : "Slėpti Sill"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skjul Rectangle"
+            "value" : "Skjul Sill"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verberg Rectangle"
+            "value" : "Verberg Sill"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gøym Rectangle"
+            "value" : "Gøym Sill"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ukryj Rectangle"
+            "value" : "Ukryj Sill"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ocultar Rectangle"
+            "value" : "Ocultar Sill"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ocultar Rectangle"
+            "value" : "Ocultar Sill"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ascunde Rectangle"
+            "value" : "Ascunde Sill"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Скрыть Rectangle"
+            "value" : "Скрыть Sill"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skryť Rectangle"
+            "value" : "Skryť Sill"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dölj Rectangle"
+            "value" : "Dölj Sill"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle'ı Gizle"
+            "value" : "Sill'ı Gizle"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сховати Rectangle"
+            "value" : "Сховати Sill"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ẩn Rectangle"
+            "value" : "Ẩn Sill"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "隐藏 Rectangle"
+            "value" : "隐藏 Sill"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "隱藏 Rectangle"
+            "value" : "隱藏 Sill"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "隱藏Rectangle"
+            "value" : "隱藏Sill"
           }
         }
       }
@@ -21920,194 +21920,194 @@
         }
       }
     },
-    "In System Settings, go to Privacy & Security → System & App Protection Override, click +, and choose Rectangle from the menu. If it isn't there, find it in your Applications folder." : {
+    "In System Settings, go to Privacy & Security → System & App Protection Override, click +, and choose Sill from the menu. If it isn't there, find it in your Applications folder." : {
       "comment" : "Step 1 description for macOS 27.3 and later.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sistem Ayarları'nda Gizlilik ve Güvenlik → Sistem ve Uygulama Koruması Geçersiz Kılma bölümüne gidin, + düğmesini tıklayın ve menüden Rectangle'ı seçin. Listede yoksa Uygulamalar klasörünüzden bulun."
+            "value" : "Sistem Ayarları'nda Gizlilik ve Güvenlik → Sistem ve Uygulama Koruması Geçersiz Kılma bölümüne gidin, + düğmesini tıklayın ve menüden Sill'ı seçin. Listede yoksa Uygulamalar klasörünüzden bulun."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在“系统设置”中，前往“隐私与安全”→“系统与App保护覆盖”，点按 +，并从菜单中选择 Rectangle。如果菜单中没有，请在“应用程序”文件夹中查找。"
+            "value" : "在“系统设置”中，前往“隐私与安全”→“系统与App保护覆盖”，点按 +，并从菜单中选择 Sill。如果菜单中没有，请在“应用程序”文件夹中查找。"
           }
         }
       }
     },
-    "In the Rectangle menu, enable Todo Mode." : {
+    "In the Sill menu, enable Todo Mode." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In the Rectangle menu, enable Todo Mode."
+            "value" : "In the Sill menu, enable Todo Mode."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En el menú de Rectangle, activa el modo 'Todo'."
+            "value" : "En el menú de Sill, activa el modo 'Todo'."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En el menú de Rectangle, activa el modo 'Todo'."
+            "value" : "En el menú de Sill, activa el modo 'Todo'."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "در منوی Rectangle، حالت Todo را فعال کنید."
+            "value" : "در منوی Sill، حالت Todo را فعال کنید."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle मेन्यू में टूडू मोड सक्षम करें।"
+            "value" : "Sill मेन्यू में टूडू मोड सक्षम करें।"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nel menu di Rectangle, attiva la modalità In evidenza."
+            "value" : "Nel menu di Sill, attiva la modalità In evidenza."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "RectangleのメニューからTodoモードを有効にします。"
+            "value" : "SillのメニューからTodoモードを有効にします。"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No menu do Rectangle, ative o Modo Tarefas."
+            "value" : "No menu do Sill, ative o Modo Tarefas."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "В меню Rectangle выберите «Включить режим списка дел»."
+            "value" : "В меню Sill выберите «Включить режим списка дел»."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle menüsünde Todo Modunu etkinleştirin."
+            "value" : "Sill menüsünde Todo Modunu etkinleştirin."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "У меню Rectangle виберіть «Увімкнути режим списку справ»."
+            "value" : "У меню Sill виберіть «Увімкнути режим списку справ»."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Rectangle 菜单中，启用待办模式。"
+            "value" : "在 Sill 菜单中，启用待办模式。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Rectangle 選單中，啟用待辦模式。"
+            "value" : "在 Sill 選單中，啟用待辦模式。"
           }
         }
       }
     },
-    "In the Rectangle menu, select\n\"Use [Application] as Todo App\"" : {
+    "In the Sill menu, select\n\"Use [Application] as Todo App\"" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In the Rectangle menu, select\n\"Use [Application] as Todo App\""
+            "value" : "In the Sill menu, select\n\"Use [Application] as Todo App\""
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En el menú de Rectangle, selecciona\n\"Usar [Aplicación] como aplicación 'Todo'\""
+            "value" : "En el menú de Sill, selecciona\n\"Usar [Aplicación] como aplicación 'Todo'\""
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En el menú de Rectangle, selecciona\n\"Usar [Aplicación] como aplicación 'Todo'\""
+            "value" : "En el menú de Sill, selecciona\n\"Usar [Aplicación] como aplicación 'Todo'\""
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "در منوی Rectangle، گزینهٔ\n«استفاده از [برنامه] به‌عنوان برنامهٔ Todo» را انتخاب کنید"
+            "value" : "در منوی Sill، گزینهٔ\n«استفاده از [برنامه] به‌عنوان برنامهٔ Todo» را انتخاب کنید"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle मेन्यू में चुनें\n\"[ऐप्लिकेशन] को टूडू ऐप के रूप में उपयोग करें\""
+            "value" : "Sill मेन्यू में चुनें\n\"[ऐप्लिकेशन] को टूडू ऐप के रूप में उपयोग करें\""
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nel menu di Rectangle, seleziona\n\"Usa [Applicazione] come applicazione in evidenza\""
+            "value" : "Nel menu di Sill, seleziona\n\"Usa [Applicazione] come applicazione in evidenza\""
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangleのメニューにある\n\"[アプリケーション名]をTodoアプリとして使う\"を選択します"
+            "value" : "Sillのメニューにある\n\"[アプリケーション名]をTodoアプリとして使う\"を選択します"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No menu do Rectangle, selecione\n\"Usar [app] como app de tarefas\""
+            "value" : "No menu do Sill, selecione\n\"Usar [app] como app de tarefas\""
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "В меню Rectangle выберите\n«Использовать [Приложение] как список дел»"
+            "value" : "В меню Sill выберите\n«Использовать [Приложение] как список дел»"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle menüsünde\n\"[Uygulama] uygulamasını Todo Uygulaması Olarak Kullan\"ı seçin"
+            "value" : "Sill menüsünde\n\"[Uygulama] uygulamasını Todo Uygulaması Olarak Kullan\"ı seçin"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "У меню Rectangle виберіть\n«Використовувати [Програма] як список справ»"
+            "value" : "У меню Sill виберіть\n«Використовувати [Програма] як список справ»"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Rectangle 菜单中，选择\n“使用［应用］作为待办应用”"
+            "value" : "在 Sill 菜单中，选择\n“使用［应用］作为待办应用”"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Rectangle 選單中，選擇\n「使用［應用程式］作為待辦應用程式」"
+            "value" : "在 Sill 選單中，選擇\n「使用［應用程式］作為待辦應用程式」"
           }
         }
       }
     },
-    "In the System & App Protection Override setting, allow Rectangle to control %@" : {
+    "In the System & App Protection Override setting, allow Sill to control %@" : {
       "localizations" : {
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "请在“系统与App保护覆盖”设置中允许 Rectangle 控制“%@”"
+            "value" : "请在“系统与App保护覆盖”设置中允许 Sill 控制“%@”"
           }
         }
       }
@@ -22137,7 +22137,7 @@
       }
     },
     "It doesn't collect your data or send it anywhere." : {
-      "comment" : "Text describing the functionality of Rectangle that it doesn't have.",
+      "comment" : "Text describing the functionality of Sill that it doesn't have.",
       "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
       "localizations" : {
@@ -22156,7 +22156,7 @@
       }
     },
     "It doesn't read your messages, email, photos, files, or browsing history." : {
-      "comment" : "Text describing the functionality of Rectangle that it doesn't have.",
+      "comment" : "Text describing the functionality of Sill that it doesn't have.",
       "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
       "localizations" : {
@@ -22175,7 +22175,7 @@
       }
     },
     "It doesn't read, collect, or transmit any of your data." : {
-      "comment" : "Description of the data that Rectangle does not collect.",
+      "comment" : "Description of the data that Sill does not collect.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "zh-Hans" : {
@@ -25163,7 +25163,7 @@
         }
       }
     },
-    "macOS shows a strong warning for every app that asks for this permission. It lists everything such an app could do, not what Rectangle does." : {
+    "macOS shows a strong warning for every app that asks for this permission. It lists everything such an app could do, not what Sill does." : {
       "comment" : "A description of the warning that appears on macOS when the app requests System & App Protection Override.",
       "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
@@ -25171,13 +25171,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS bu izni isteyen her uygulama için güçlü bir uyarı gösterir. Bu uyarı, böyle bir uygulamanın yapabileceği her şeyi listeler; Rectangle'ın yaptıklarını değil."
+            "value" : "macOS bu izni isteyen her uygulama için güçlü bir uyarı gösterir. Bu uyarı, böyle bir uygulamanın yapabileceği her şeyi listeler; Sill'ın yaptıklarını değil."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS 会对每个请求此权限的应用显示强烈警告。警告列出的是拥有该权限的应用理论上能做的所有事，而非 Rectangle 实际会做的事。"
+            "value" : "macOS 会对每个请求此权限的应用显示强烈警告。警告列出的是拥有该权限的应用理论上能做的所有事，而非 Sill 实际会做的事。"
           }
         }
       }
@@ -30082,13 +30082,13 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle no tiene permiso para controlar tu Mac"
+            "value" : "Sill no tiene permiso para controlar tu Mac"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle no tiene permiso para controlar tu Mac"
+            "value" : "Sill no tiene permiso para controlar tu Mac"
           }
         },
         "fa" : {
@@ -32701,7 +32701,7 @@
         }
       }
     },
-    "Quit Rectangle" : {
+    "Quit Sill" : {
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -32713,187 +32713,187 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sortir de Rectangle"
+            "value" : "Sortir de Sill"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sortir de Rectangle"
+            "value" : "Sortir de Sill"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ukončit Rectangle"
+            "value" : "Ukončit Sill"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle beenden"
+            "value" : "Sill beenden"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quit Rectangle"
+            "value" : "Quit Sill"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salir de Rectangle"
+            "value" : "Salir de Sill"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salir de Rectangle"
+            "value" : "Salir de Sill"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "خروج از Rectangle"
+            "value" : "خروج از Sill"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quitter Rectangle"
+            "value" : "Quitter Sill"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle बंद करें"
+            "value" : "Sill बंद करें"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keluar Rectangle"
+            "value" : "Keluar Sill"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Esci da Rectangle"
+            "value" : "Esci da Sill"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangleを終了"
+            "value" : "Sillを終了"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 종료"
+            "value" : "Sill 종료"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Išeiti iš Rectangle"
+            "value" : "Išeiti iš Sill"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avslutt Rectangle"
+            "value" : "Avslutt Sill"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle stoppen"
+            "value" : "Sill stoppen"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avslutt Rectangle"
+            "value" : "Avslutt Sill"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wyjdź z Rectangle."
+            "value" : "Wyjdź z Sill."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Encerrar Rectangle"
+            "value" : "Encerrar Sill"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sair do Rectangle"
+            "value" : "Sair do Sill"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Închide Rectangle"
+            "value" : "Închide Sill"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Завершить Rectangle"
+            "value" : "Завершить Sill"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ukončiť Rectangle"
+            "value" : "Ukončiť Sill"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avsluta Rectangle"
+            "value" : "Avsluta Sill"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle'dan Çık"
+            "value" : "Sill'dan Çık"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Завершити Rectangle"
+            "value" : "Завершити Sill"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Thoát Rectangle"
+            "value" : "Thoát Sill"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "退出 Rectangle"
+            "value" : "退出 Sill"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "結束 Rectangle"
+            "value" : "結束 Sill"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "結束Rectangle"
+            "value" : "結束Sill"
           }
         }
       }
@@ -33187,7 +33187,7 @@
         }
       }
     },
-    "Rectangle" : {
+    "Sill" : {
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -33199,192 +33199,192 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle"
+            "value" : "Sill"
           }
         }
       }
     },
-    "Rectangle Help" : {
+    "Sill Help" : {
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -33396,221 +33396,221 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajuda de Rectangle"
+            "value" : "Ajuda de Sill"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajuda de Rectangle"
+            "value" : "Ajuda de Sill"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle nápověda"
+            "value" : "Sill nápověda"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle-Hilfe"
+            "value" : "Sill-Hilfe"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle Help"
+            "value" : "Sill Help"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ayuda de Rectangle"
+            "value" : "Ayuda de Sill"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ayuda de Rectangle"
+            "value" : "Ayuda de Sill"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "راهنمای Rectangle"
+            "value" : "راهنمای Sill"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aide Rectangle"
+            "value" : "Aide Sill"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle सहायता"
+            "value" : "Sill सहायता"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bantuan Rectangle"
+            "value" : "Bantuan Sill"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aiuto su Rectangle"
+            "value" : "Aiuto su Sill"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangleヘルプ"
+            "value" : "Sillヘルプ"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 도움말"
+            "value" : "Sill 도움말"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle Pagalba"
+            "value" : "Sill Pagalba"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle-hjelp"
+            "value" : "Sill-hjelp"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle hulp"
+            "value" : "Sill hulp"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle-hjelp"
+            "value" : "Sill-hjelp"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pomoc Rectangle"
+            "value" : "Pomoc Sill"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajuda do Rectangle"
+            "value" : "Ajuda do Sill"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajuda do Rectangle"
+            "value" : "Ajuda do Sill"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajutor Rectangle"
+            "value" : "Ajutor Sill"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Справка Rectangle"
+            "value" : "Справка Sill"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pomocník pre Rectangle"
+            "value" : "Pomocník pre Sill"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle-hjälp"
+            "value" : "Sill-hjälp"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle Yardım"
+            "value" : "Sill Yardım"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Довідка Rectangle"
+            "value" : "Довідка Sill"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trợ giúp của Rectangle"
+            "value" : "Trợ giúp của Sill"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 帮助"
+            "value" : "Sill 帮助"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 輔助說明"
+            "value" : "Sill 輔助說明"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle輔助說明"
+            "value" : "Sill輔助說明"
           }
         }
       }
     },
-    "Rectangle is open source, so anyone can check this." : {
-      "comment" : "A description of the open-source nature of Rectangle.",
+    "Sill is open source, so anyone can check this." : {
+      "comment" : "A description of the open-source nature of Sill.",
       "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle açık kaynaklıdır, bu yüzden herkes bunu doğrulayabilir."
+            "value" : "Sill açık kaynaklıdır, bu yüzden herkes bunu doğrulayabilir."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 是开源软件，任何人都可以审查代码来验证。"
+            "value" : "Sill 是开源软件，任何人都可以审查代码来验证。"
           }
         }
       }
     },
-    "Rectangle isn't allowed to control %@" : {
+    "Sill isn't allowed to control %@" : {
       "localizations" : {
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 未获授权控制“%@”"
+            "value" : "Sill 未获授权控制“%@”"
           }
         }
       }
     },
-    "Rectangle needs your permission to control your window positions." : {
+    "Sill needs your permission to control your window positions." : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -33621,210 +33621,210 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle necessita el vostre permís per controlar les posicions de les finestres."
+            "value" : "Sill necessita el vostre permís per controlar les posicions de les finestres."
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle necessita el vostre permís per controlar les posicions de les finestres."
+            "value" : "Sill necessita el vostre permís per controlar les posicions de les finestres."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle potřebuje vaše povolení, aby mohl ovládat pozice oken."
+            "value" : "Sill potřebuje vaše povolení, aby mohl ovládat pozice oken."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle benötigt deine Erlaubnis, um Fensterpositionen zu steuern."
+            "value" : "Sill benötigt deine Erlaubnis, um Fensterpositionen zu steuern."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle needs your permission to control your window positions."
+            "value" : "Sill needs your permission to control your window positions."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle necesita tu permiso para controlar la posición de las ventanas."
+            "value" : "Sill necesita tu permiso para controlar la posición de las ventanas."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle necesita tu permiso para controlar la posición de las ventanas."
+            "value" : "Sill necesita tu permiso para controlar la posición de las ventanas."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "برای کنترل موقعیت پنجره‌های شما، Rectangle به اجازه نیاز دارد."
+            "value" : "برای کنترل موقعیت پنجره‌های شما، Sill به اجازه نیاز دارد."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle requiert votre permission pour contrôler la position de vos fenêtres."
+            "value" : "Sill requiert votre permission pour contrôler la position de vos fenêtres."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle को आपकी विंडो की स्थितियाँ नियंत्रित करने के लिए आपकी अनुमति चाहिए।"
+            "value" : "Sill को आपकी विंडो की स्थितियाँ नियंत्रित करने के लिए आपकी अनुमति चाहिए।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle memerlukan izin anda untuk mengatur posisi jendela."
+            "value" : "Sill memerlukan izin anda untuk mengatur posisi jendela."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle ha bisogno del tuo permesso per controllare le posizioni delle tue finestre."
+            "value" : "Sill ha bisogno del tuo permesso per controllare le posizioni delle tue finestre."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangleがウインドウの位置を制御するには許可が必要です。"
+            "value" : "Sillがウインドウの位置を制御するには許可が必要です。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle은 창 위치를 제어하기 위해 권한이 필요합니다."
+            "value" : "Sill은 창 위치를 제어하기 위해 권한이 필요합니다."
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle reikia jūsų leidimo valdyti langų padėtį"
+            "value" : "Sill reikia jūsų leidimo valdyti langų padėtį"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle trenger lov av deg for å kontrollere vindusposisjonene."
+            "value" : "Sill trenger lov av deg for å kontrollere vindusposisjonene."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle heeft uw toestemming nodig om uw vensterposities te kunnen aanpassen."
+            "value" : "Sill heeft uw toestemming nodig om uw vensterposities te kunnen aanpassen."
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle treng lov av deg for å kontrollera vindaugsposisjonane."
+            "value" : "Sill treng lov av deg for å kontrollera vindaugsposisjonane."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle potrzebuje twojego pozwolenia, aby móc sterować pozycjami okna."
+            "value" : "Sill potrzebuje twojego pozwolenia, aby móc sterować pozycjami okna."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Rectangle precisa de sua permissão para controlar a posição das janelas."
+            "value" : "O Sill precisa de sua permissão para controlar a posição das janelas."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Rectangle precisa da sua permissão para controlar as posições das janelas."
+            "value" : "O Sill precisa da sua permissão para controlar as posições das janelas."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle are nevoie de permisiunea ta pentru a controla poziția ferestrelor tale."
+            "value" : "Sill are nevoie de permisiunea ta pentru a controla poziția ferestrelor tale."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle нужно Ваше разрешение, чтобы перемещать окна и менять их размер"
+            "value" : "Sill нужно Ваше разрешение, чтобы перемещать окна и менять их размер"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle potrebuje povolenie na ovládanie umiestnenia tvojich okien."
+            "value" : "Sill potrebuje povolenie na ovládanie umiestnenia tvojich okien."
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle behöver ditt tillstånd för att kontrollera dina fönsterpositioner."
+            "value" : "Sill behöver ditt tillstånd för att kontrollera dina fönsterpositioner."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle'ın pencere konumlarını değiştirebilmek için izninize ihtiyacı var."
+            "value" : "Sill'ın pencere konumlarını değiştirebilmek için izninize ihtiyacı var."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle потрібен ваш дозвіл, щоб переміщати вікна та змінювати їхній розмір"
+            "value" : "Sill потрібен ваш дозвіл, щоб переміщати вікна та змінювати їхній розмір"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle cần sự cho phép của bạn để điều khỉển vị trí cửa sổ."
+            "value" : "Sill cần sự cho phép của bạn để điều khỉển vị trí cửa sổ."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 需要您的允许以控制窗口位置。"
+            "value" : "Sill 需要您的允许以控制窗口位置。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 需要您的許可來控制視窗位置。"
+            "value" : "Sill 需要您的許可來控制視窗位置。"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle需要你的允許以控制視窗位置。"
+            "value" : "Sill需要你的允許以控制視窗位置。"
           }
         }
       }
     },
-    "Rectangle needs your permission to move and resize the windows of your other apps." : {
+    "Sill needs your permission to move and resize the windows of your other apps." : {
       "comment" : "A description of the accessibility permission.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle'ın diğer uygulamalarınızın pencerelerini taşıyıp yeniden boyutlandırabilmesi için izninize ihtiyacı var."
+            "value" : "Sill'ın diğer uygulamalarınızın pencerelerini taşıyıp yeniden boyutlandırabilmesi için izninize ihtiyacı var."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 需要您的授权才能移动和调整其他应用的窗口大小。"
+            "value" : "Sill 需要您的授权才能移动和调整其他应用的窗口大小。"
           }
         }
       }
     },
-    "Rectangle Settings" : {
+    "Sill Settings" : {
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -33836,187 +33836,187 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preferències de Rectangle"
+            "value" : "Preferències de Sill"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preferències de Rectangle"
+            "value" : "Preferències de Sill"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle předvolby"
+            "value" : "Sill předvolby"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle-Einstellungen"
+            "value" : "Sill-Einstellungen"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle Settings"
+            "value" : "Sill Settings"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajustes de Rectangle"
+            "value" : "Ajustes de Sill"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajustes de Rectangle"
+            "value" : "Ajustes de Sill"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "تنظیمات Rectangle"
+            "value" : "تنظیمات Sill"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Préférences Rectangle"
+            "value" : "Préférences Sill"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle सेटिंग"
+            "value" : "Sill सेटिंग"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preferensi Rectangle"
+            "value" : "Preferensi Sill"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preferenze Rectangle"
+            "value" : "Preferenze Sill"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle環境設定"
+            "value" : "Sill環境設定"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 설정"
+            "value" : "Sill 설정"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle nustatymai"
+            "value" : "Sill nustatymai"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle-innstillinger"
+            "value" : "Sill-innstillinger"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voorkeuren Rectangle"
+            "value" : "Voorkeuren Sill"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle-innstillingar"
+            "value" : "Sill-innstillingar"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preferencje Rectangle"
+            "value" : "Preferencje Sill"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajustes do Rectangle"
+            "value" : "Ajustes do Sill"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preferências do Rectangle"
+            "value" : "Preferências do Sill"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preferințe Rectangle"
+            "value" : "Preferințe Sill"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Настройки Rectangle"
+            "value" : "Настройки Sill"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle predvoľby"
+            "value" : "Sill predvoľby"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle-inställningar"
+            "value" : "Sill-inställningar"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle Tercihleri"
+            "value" : "Sill Tercihleri"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Параметри Rectangle"
+            "value" : "Параметри Sill"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cài đặt của Rectangle"
+            "value" : "Cài đặt của Sill"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 设置"
+            "value" : "Sill 设置"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 設定"
+            "value" : "Sill 設定"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle偏好設定"
+            "value" : "Sill偏好設定"
           }
         }
       }
@@ -42294,79 +42294,79 @@
         }
       }
     },
-    "Tiling in Rectangle has been disabled" : {
+    "Tiling in Sill has been disabled" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tiling in Rectangle has been disabled"
+            "value" : "Tiling in Sill has been disabled"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se ha desactivado el mosaico de Rectangle"
+            "value" : "Se ha desactivado el mosaico de Sill"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se ha desactivado el mosaico de Rectangle"
+            "value" : "Se ha desactivado el mosaico de Sill"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "چیدمان کاشی‌وار در Rectangle غیرفعال شده است"
+            "value" : "چیدمان کاشی‌وار در Sill غیرفعال شده است"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle में टाइलिंग अक्षम कर दी गई है"
+            "value" : "Sill में टाइलिंग अक्षम कर दी गई है"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L'affiancamento di Rectangle è stato disattivato"
+            "value" : "L'affiancamento di Sill è stato disattivato"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle のタイル表示機能が無効になりました"
+            "value" : "Sill のタイル表示機能が無効になりました"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle의 타일 정리 기능이 비활성화됨"
+            "value" : "Sill의 타일 정리 기능이 비활성화됨"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A organização lado a lado do Rectangle foi desativada"
+            "value" : "A organização lado a lado do Sill foi desativada"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle больше не раскладывает окна у краев экрана"
+            "value" : "Sill больше не раскладывает окна у краев экрана"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle'da döşeme kapatıldı"
+            "value" : "Sill'da döşeme kapatıldı"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle більше не розкладає вікна біля країв екрана"
+            "value" : "Sill більше не розкладає вікна біля країв екрана"
           }
         },
         "vi" : {
@@ -42378,13 +42378,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 中的窗口平铺功能已被禁用"
+            "value" : "Sill 中的窗口平铺功能已被禁用"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 的視窗並排功能已停用"
+            "value" : "Sill 的視窗並排功能已停用"
           }
         }
       }
@@ -42484,198 +42484,198 @@
         }
       }
     },
-    "To let Rectangle manage the title bar double click functionality, you need to disable the corresponding macOS setting." : {
+    "To let Sill manage the title bar double click functionality, you need to disable the corresponding macOS setting." : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pour permettre à Rectangle de gérer la fonctionnalité de double-clic sur la barre de titre d'une fenêtre, vous devez désactiver le paramètre macOS correspondant."
+            "value" : "Pour permettre à Sill de gérer la fonctionnalité de double-clic sur la barre de titre d'une fenêtre, vous devez désactiver le paramètre macOS correspondant."
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Rectangle manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Sill manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Rectangle manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Sill manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Rectangle manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Sill manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Damit Rectangle die Doppelklickfunktion der Titelleiste verwalten kann, muss die entsprechende macOS Systemeinstellung deaktiviert werden."
+            "value" : "Damit Sill die Doppelklickfunktion der Titelleiste verwalten kann, muss die entsprechende macOS Systemeinstellung deaktiviert werden."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Rectangle manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Sill manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Para que Rectangle gestione el doble clic en la barra de título, tienes que desactivar el ajuste correspondiente de macOS."
+            "value" : "Para que Sill gestione el doble clic en la barra de título, tienes que desactivar el ajuste correspondiente de macOS."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Para que Rectangle gestione el doble clic en la barra de título, tienes que desactivar el ajuste correspondiente de macOS."
+            "value" : "Para que Sill gestione el doble clic en la barra de título, tienes que desactivar el ajuste correspondiente de macOS."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "برای اینکه Rectangle عملکرد دوبار کلیک روی نوار عنوان را مدیریت کند، باید تنظیم مربوطه در macOS را غیرفعال کنید."
+            "value" : "برای اینکه Sill عملکرد دوبار کلیک روی نوار عنوان را مدیریت کند، باید تنظیم مربوطه در macOS را غیرفعال کنید."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pour permettre à Rectangle de gérer la fonctionnalité de double-clic sur la barre de titre d'une fenêtre, vous devez désactiver le paramètre macOS correspondant."
+            "value" : "Pour permettre à Sill de gérer la fonctionnalité de double-clic sur la barre de titre d'une fenêtre, vous devez désactiver le paramètre macOS correspondant."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "टाइटल बार पर डबल-क्लिक का काम Rectangle को सौंपने के लिए, आपको macOS की संबंधित सेटिंग अक्षम करनी होगी।"
+            "value" : "टाइटल बार पर डबल-क्लिक का काम Sill को सौंपने के लिए, आपको macOS की संबंधित सेटिंग अक्षम करनी होगी।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Rectangle manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Sill manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Per permettere a Rectangle di gestire la funzione di doppio clic sulla barra del titolo, devi disabilitare l'impostazione di macOS corrispondente."
+            "value" : "Per permettere a Sill di gestire la funzione di doppio clic sulla barra del titolo, devi disabilitare l'impostazione di macOS corrispondente."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangleがタイトルバーのダブルクリック機能を管理するには、該当するmacOSの設定を無効にする必要があります。"
+            "value" : "Sillがタイトルバーのダブルクリック機能を管理するには、該当するmacOSの設定を無効にする必要があります。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle이 제목 막대 두 번 클릭 기능을 제어하려면, 해당하는 macOS 설정을 꺼야 합니다."
+            "value" : "Sill이 제목 막대 두 번 클릭 기능을 제어하려면, 해당하는 macOS 설정을 꺼야 합니다."
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Norėdami leisti „Rectangle“ valdyti antraštės juostos dvigubą spustelėjimą, turite išjungti atitinkamą „macOS“ nustatymą."
+            "value" : "Norėdami leisti „Sill“ valdyti antraštės juostos dvigubą spustelėjimą, turite išjungti atitinkamą „macOS“ nustatymą."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "For å la Rectangle styre dobbeltklikking i vindustittelen må du slå av den tilsvarende innstillinga i macOS."
+            "value" : "For å la Sill styre dobbeltklikking i vindustittelen må du slå av den tilsvarende innstillinga i macOS."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Rectangle manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Sill manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "For å la Rectangle styra dobbeltklikking i vindaugstittelen må du slå av den tilsvarande innstillinga i macOS."
+            "value" : "For å la Sill styra dobbeltklikking i vindaugstittelen må du slå av den tilsvarande innstillinga i macOS."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Rectangle manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Sill manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Para que o Rectangle controle o clique duplo na barra de título, você precisa desativar a configuração correspondente do macOS."
+            "value" : "Para que o Sill controle o clique duplo na barra de título, você precisa desativar a configuração correspondente do macOS."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Rectangle manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Sill manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Rectangle manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Sill manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Чтобы Rectangle реагировал на двойное нажатие на строку заголовка окна, выключите это действие в Системных настройках."
+            "value" : "Чтобы Sill реагировал на двойное нажатие на строку заголовка окна, выключите это действие в Системных настройках."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aby Rectangle mohol spravovať funkciu dvojitého kliknutia v lište s názvom, musíš vypnúť príslušné nastavenie v macOS."
+            "value" : "Aby Sill mohol spravovať funkciu dvojitého kliknutia v lište s názvom, musíš vypnúť príslušné nastavenie v macOS."
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Rectangle manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Sill manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Başlık çubuğuna çift tıklama işlevini Rectangle'ın yönetebilmesi için ilgili macOS ayarını kapatmanız gerekir."
+            "value" : "Başlık çubuğuna çift tıklama işlevini Sill'ın yönetebilmesi için ilgili macOS ayarını kapatmanız gerekir."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Щоб Rectangle реагував на подвійне клацання на заголовку вікна, вимкніть цю дію в Системних параметрах."
+            "value" : "Щоб Sill реагував на подвійне клацання на заголовку вікна, вимкніть цю дію в Системних параметрах."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Để cho phép Rectangle quản lý chức năng nhấp đúp vào thanh tiêu đề, bạn cần phải tắt cài đặt macOS tương ứng."
+            "value" : "Để cho phép Sill quản lý chức năng nhấp đúp vào thanh tiêu đề, bạn cần phải tắt cài đặt macOS tương ứng."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "要让 Rectangle 管理连按标题栏的功能，需要禁用 macOS 中的相应设置。"
+            "value" : "要让 Sill 管理连按标题栏的功能，需要禁用 macOS 中的相应设置。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "若要讓 Rectangle 管理標題列連點功能，您需要停用對應的 macOS 設定。"
+            "value" : "若要讓 Sill 管理標題列連點功能，您需要停用對應的 macOS 設定。"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Rectangle manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Sill manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         }
       }
@@ -50133,7 +50133,7 @@
         }
       }
     },
-    "Welcome to Rectangle!" : {
+    "Welcome to Sill!" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -50144,187 +50144,187 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Benvingut a Rectangle!"
+            "value" : "Benvingut a Sill!"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Benvingut a Rectangle!"
+            "value" : "Benvingut a Sill!"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vítejte do Rectangle!"
+            "value" : "Vítejte do Sill!"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Willkommen bei Rectangle!"
+            "value" : "Willkommen bei Sill!"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Welcome to Rectangle!"
+            "value" : "Welcome to Sill!"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "¡Bienvenido a Rectangle!"
+            "value" : "¡Bienvenido a Sill!"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "¡Bienvenido a Rectangle!"
+            "value" : "¡Bienvenido a Sill!"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "به Rectangle خوش آمدید!"
+            "value" : "به Sill خوش آمدید!"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bienvenue dans Rectangle !"
+            "value" : "Bienvenue dans Sill !"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle में आपका स्वागत है!"
+            "value" : "Sill में आपका स्वागत है!"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Selamat Datang di Rectangle!"
+            "value" : "Selamat Datang di Sill!"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle ti dà il benvenuto!"
+            "value" : "Sill ti dà il benvenuto!"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangleへようこそ!"
+            "value" : "Sillへようこそ!"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle에 오신 것을 환영합니다!"
+            "value" : "Sill에 오신 것을 환영합니다!"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sveiki atvykę į Rectangle!"
+            "value" : "Sveiki atvykę į Sill!"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Velkommen til Rectangle!"
+            "value" : "Velkommen til Sill!"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Welcome to Rectangle!"
+            "value" : "Welcome to Sill!"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Velkomen til Rectangle!"
+            "value" : "Velkomen til Sill!"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Witaj w Rectangle!"
+            "value" : "Witaj w Sill!"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Boas-vindas ao Rectangle!"
+            "value" : "Boas-vindas ao Sill!"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bem-vindo ao Rectangle!"
+            "value" : "Bem-vindo ao Sill!"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bine ai venit în Rectangle!"
+            "value" : "Bine ai venit în Sill!"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Добро пожаловать в Rectangle!"
+            "value" : "Добро пожаловать в Sill!"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Víta Ťa Rectangle!"
+            "value" : "Víta Ťa Sill!"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Välkommen till Rectangle!"
+            "value" : "Välkommen till Sill!"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle'a Hoşgeldiniz!"
+            "value" : "Sill'a Hoşgeldiniz!"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ласкаво просимо до Rectangle!"
+            "value" : "Ласкаво просимо до Sill!"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chào mừng đến với Rectangle!"
+            "value" : "Chào mừng đến với Sill!"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "欢迎使用 Rectangle！"
+            "value" : "欢迎使用 Sill！"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "歡迎使用 Rectangle！"
+            "value" : "歡迎使用 Sill！"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "歡迎使用Rectangle！"
+            "value" : "歡迎使用Sill！"
           }
         }
       }
@@ -50526,38 +50526,38 @@
         }
       }
     },
-    "What Rectangle does with this access" : {
+    "What Sill does with this access" : {
       "comment" : "A heading for the accessibility usage information.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle bu erişimle ne yapar"
+            "value" : "Sill bu erişimle ne yapar"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 使用此权限做什么"
+            "value" : "Sill 使用此权限做什么"
           }
         }
       }
     },
-    "What Rectangle doesn't do" : {
-      "comment" : "A heading for the list of things that Rectangle doesn't do.",
+    "What Sill doesn't do" : {
+      "comment" : "A heading for the list of things that Sill doesn't do.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle neler yapmaz"
+            "value" : "Sill neler yapmaz"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle 不会做什么"
+            "value" : "Sill 不会做什么"
           }
         }
       }
@@ -50638,7 +50638,7 @@
         }
       }
     },
-    "When the menu bar icon is hidden, relaunch Rectangle from Finder to open" : {
+    "When the menu bar icon is hidden, relaunch Sill from Finder to open" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -50649,187 +50649,187 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quan la icona de la barra de menús estigui amagada, torneu a iniciar Rectangle des del Finder per obrir el menú."
+            "value" : "Quan la icona de la barra de menús estigui amagada, torneu a iniciar Sill des del Finder per obrir el menú."
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quan la icona de la barra de menús estigui amagada, torneu a iniciar Rectangle des del Finder per obrir el menú."
+            "value" : "Quan la icona de la barra de menús estigui amagada, torneu a iniciar Sill des del Finder per obrir el menú."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pokud je ikona skrytá v řádku nabídek, tak znovu spusťte Rectangle přes Finder"
+            "value" : "Pokud je ikona skrytá v řádku nabídek, tak znovu spusťte Sill přes Finder"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wenn das Menüleistensymbol ausgeblendet ist, starte Rectangle im Finder neu, um die Rectangle-Einstellungen zu öffnen."
+            "value" : "Wenn das Menüleistensymbol ausgeblendet ist, starte Sill im Finder neu, um die Sill-Einstellungen zu öffnen."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "When the menu bar icon is hidden, relaunch Rectangle from Finder to open"
+            "value" : "When the menu bar icon is hidden, relaunch Sill from Finder to open"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Con el icono de la barra de menús oculto, vuelve a abrir Rectangle desde el Finder para ver el menú."
+            "value" : "Con el icono de la barra de menús oculto, vuelve a abrir Sill desde el Finder para ver el menú."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Con el icono de la barra de menús oculto, vuelve a abrir Rectangle desde el Finder para ver el menú."
+            "value" : "Con el icono de la barra de menús oculto, vuelve a abrir Sill desde el Finder para ver el menú."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "هنگامی که آیکون نوار منو پنهان است، برای باز کردن Rectangle آن را دوباره از Finder اجرا کنید"
+            "value" : "هنگامی که آیکون نوار منو پنهان است، برای باز کردن Sill آن را دوباره از Finder اجرا کنید"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lorsque l'icône de la barre des menus est masquée, relancez Rectangle depuis le Finder pour ouvrir le menu."
+            "value" : "Lorsque l'icône de la barre des menus est masquée, relancez Sill depuis le Finder pour ouvrir le menu."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "मेन्यू बार आइकॉन छिपा होने पर, Rectangle को Finder से फिर से खोलें"
+            "value" : "मेन्यू बार आइकॉन छिपा होने पर, Sill को Finder से फिर से खोलें"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Saat ikon bilah menu disembunyikan, luncurkan kembali Rectangle dari Finder untuk membuka menu."
+            "value" : "Saat ikon bilah menu disembunyikan, luncurkan kembali Sill dari Finder untuk membuka menu."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quando l'icona dalla barra dei menu è nascosta, rilancia Rectangle dal Finder per aprire il menu."
+            "value" : "Quando l'icona dalla barra dei menu è nascosta, rilancia Sill dal Finder per aprire il menu."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "メニューバーのアイコンが非表示の場合にメニューを開くには、FinderからRectangleを再起動してください。"
+            "value" : "メニューバーのアイコンが非表示の場合にメニューを開くには、FinderからSillを再起動してください。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "메뉴 막대 아이콘이 숨겨져 있을 경우, Finder에서 Rectangle를 다시 시작하여 메뉴를 여십시오."
+            "value" : "메뉴 막대 아이콘이 숨겨져 있을 경우, Finder에서 Sill를 다시 시작하여 메뉴를 여십시오."
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jei meniu juostos piktograma yra paslėpta, paleiskite Rectangle programą iš Finder, kad atidarytumėte meniu."
+            "value" : "Jei meniu juostos piktograma yra paslėpta, paleiskite Sill programą iš Finder, kad atidarytumėte meniu."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Når menyradikonet er skjult kan du starte Rectangle fra Finder for å åpne menyen."
+            "value" : "Når menyradikonet er skjult kan du starte Sill fra Finder for å åpne menyen."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Als het menubalk-pictogram verborgen is, start u Rectangle opnieuw vanuit Finder om het menu te openen."
+            "value" : "Als het menubalk-pictogram verborgen is, start u Sill opnieuw vanuit Finder om het menu te openen."
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Når menyradikonet er gøymd kan du starta Rectangle frå Finder for å opna menyen."
+            "value" : "Når menyradikonet er gøymd kan du starta Sill frå Finder for å opna menyen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gdy ikona paska menu jest ukryta, ponownie uruchom Rectangle z Findera, aby otworzyć menu."
+            "value" : "Gdy ikona paska menu jest ukryta, ponownie uruchom Sill z Findera, aby otworzyć menu."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Com o ícone da barra de menus oculto, abra o Rectangle novamente pelo Finder para acessá-lo"
+            "value" : "Com o ícone da barra de menus oculto, abra o Sill novamente pelo Finder para acessá-lo"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quando o ícone da barra de menus estiver oculto, reinicie o Rectangle do Finder para abrir o menu."
+            "value" : "Quando o ícone da barra de menus estiver oculto, reinicie o Sill do Finder para abrir o menu."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dacă iconița din bara de meniu este ascunsă, repornește Rectangle din Finder"
+            "value" : "Dacă iconița din bara de meniu este ascunsă, repornește Sill din Finder"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Чтобы открыть эти настройки без значка, запустите Rectangle еще раз из Finder."
+            "value" : "Чтобы открыть эти настройки без значка, запустите Sill еще раз из Finder."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ak je ikona v lište skrytá, znovu spusti Rectangle z Findera"
+            "value" : "Ak je ikona v lište skrytá, znovu spusti Sill z Findera"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "När menyradens ikon är dold, starta då Rectangle från Finder för att öppna menyn."
+            "value" : "När menyradens ikon är dold, starta då Sill från Finder för att öppna menyn."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Menü simgesi gizlendiğinde, menüyü açmak için Rectangle'ı Finder ile yeniden açın."
+            "value" : "Menü simgesi gizlendiğinde, menüyü açmak için Sill'ı Finder ile yeniden açın."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Щоб відкрити ці параметри без іконки, запустіть Rectangle ще раз із Finder."
+            "value" : "Щоб відкрити ці параметри без іконки, запустіть Sill ще раз із Finder."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Khi biểu tượng trên thanh menu bị ẩn, khởi chạy Rectangle từ Finder để mở lại"
+            "value" : "Khi biểu tượng trên thanh menu bị ẩn, khởi chạy Sill từ Finder để mở lại"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "隐藏菜单栏图标后，从访达重新打开 Rectangle 即可打开设置"
+            "value" : "隐藏菜单栏图标后，从访达重新打开 Sill 即可打开设置"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "選單列圖示被隱藏時，從 Finder 重新啟動 Rectangle 來打開。"
+            "value" : "選單列圖示被隱藏時，從 Finder 重新啟動 Sill 來打開。"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "選單列圖像被隱藏時，從Finder重新啟動Rectangle以開啟。"
+            "value" : "選單列圖像被隱藏時，從Finder重新啟動Sill以開啟。"
           }
         }
       }
@@ -50887,7 +50887,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle видит все дисплеи как один большой. Нужно выключить «Дисплеи с разными рабочими пространствами Spaces» в Системных настройках > Рабочий стол и Dock."
+            "value" : "Sill видит все дисплеи как один большой. Нужно выключить «Дисплеи с разными рабочими пространствами Spaces» в Системных настройках > Рабочий стол и Dock."
           }
         },
         "tr" : {
@@ -50899,7 +50899,7 @@
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rectangle бачить усі дисплеї як один великий. Потрібно вимкнути «Окремі Spaces на дисплеях» у Системних параметрах > Робочий стіл і Dock."
+            "value" : "Sill бачить усі дисплеї як один великий. Потрібно вимкнути «Окремі Spaces на дисплеях» у Системних параметрах > Робочий стіл і Dock."
           }
         },
         "zh-Hans" : {
@@ -50916,198 +50916,198 @@
         }
       }
     },
-    "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Rectangle menu or executing the associated keyboard shortcut." : {
+    "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Sill menu or executing the associated keyboard shortcut." : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "أثناء وجودك في Todo Mode ، يمكنك تحديث تخطيط Todo Mode عن طريق تحديد  'Reflow Todo ' في قائمة Rectangle أو تنفيذ اختصار لوحة المفاتيح المرتبط"
+            "value" : "أثناء وجودك في Todo Mode ، يمكنك تحديث تخطيط Todo Mode عن طريق تحديد  'Reflow Todo ' في قائمة Sill أو تنفيذ اختصار لوحة المفاتيح المرتبط"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mentre esteu al mode Todo, podeu actualitzar el disseny del mode TodoO seleccionant \"Redistribuir Todo\" al menú Rectangle o executant la drecera de teclat associada."
+            "value" : "Mentre esteu al mode Todo, podeu actualitzar el disseny del mode TodoO seleccionant \"Redistribuir Todo\" al menú Sill o executant la drecera de teclat associada."
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mentre esteu al mode Todo, podeu actualitzar el disseny del mode TodoO seleccionant \"Redistribuir Todo\" al menú Rectangle o executant la drecera de teclat associada."
+            "value" : "Mentre esteu al mode Todo, podeu actualitzar el disseny del mode TodoO seleccionant \"Redistribuir Todo\" al menú Sill o executant la drecera de teclat associada."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rozložení Todo módu můžete obnovit vybráním \"Zobrazit Todo\" v Rectangle menu nebo exekucí nastavené zkratky."
+            "value" : "Rozložení Todo módu můžete obnovit vybráním \"Zobrazit Todo\" v Sill menu nebo exekucí nastavené zkratky."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du kannst im To-do-Modus die To-do-Anwendung neu ausrichten indem du \"To-do neu ausrichten\" im Rectangle-Menü auswählst oder die zugewiesene Tastenkombination ausführst."
+            "value" : "Du kannst im To-do-Modus die To-do-Anwendung neu ausrichten indem du \"To-do neu ausrichten\" im Sill-Menü auswählst oder die zugewiesene Tastenkombination ausführst."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Rectangle menu or executing the associated keyboard shortcut."
+            "value" : "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Sill menu or executing the associated keyboard shortcut."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En el modo 'Todo', puedes actualizar la disposición seleccionando \"Reorganizar 'Todo'\" en el menú de Rectangle o usando su atajo de teclado."
+            "value" : "En el modo 'Todo', puedes actualizar la disposición seleccionando \"Reorganizar 'Todo'\" en el menú de Sill o usando su atajo de teclado."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En el modo 'Todo', puedes actualizar la disposición seleccionando \"Reorganizar 'Todo'\" en el menú de Rectangle o usando su atajo de teclado."
+            "value" : "En el modo 'Todo', puedes actualizar la disposición seleccionando \"Reorganizar 'Todo'\" en el menú de Sill o usando su atajo de teclado."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "در حین حضور در حالت Todo، می‌توانید با انتخاب «Reflow Todo» در منوی Rectangle یا با اجرای میانبر صفحه‌کلید مربوطه، چیدمان حالت Todo را تازه کنید."
+            "value" : "در حین حضور در حالت Todo، می‌توانید با انتخاب «Reflow Todo» در منوی Sill یا با اجرای میانبر صفحه‌کلید مربوطه، چیدمان حالت Todo را تازه کنید."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lorsque vous êtes en mode Todo, vous pouvez rafraîchir la vue en sélectionnant « Rafraîchir Todo » dans le menu de Rectangle ou en utilisant le raccourci clavier associé."
+            "value" : "Lorsque vous êtes en mode Todo, vous pouvez rafraîchir la vue en sélectionnant « Rafraîchir Todo » dans le menu de Sill ou en utilisant le raccourci clavier associé."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "टूडू मोड में रहते हुए, आप Rectangle मेन्यू में \"टूडू फिर से व्यवस्थित करें\" चुनकर या उससे जुड़ा कीबोर्ड शॉर्टकट दबाकर टूडू मोड का लेआउट रीफ़्रेश कर सकते हैं।"
+            "value" : "टूडू मोड में रहते हुए, आप Sill मेन्यू में \"टूडू फिर से व्यवस्थित करें\" चुनकर या उससे जुड़ा कीबोर्ड शॉर्टकट दबाकर टूडू मोड का लेआउट रीफ़्रेश कर सकते हैं।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Saat dalam Mode Todo, Anda dapat menyegarkan tata letak Mode Todo dengan memilih \"Alur Ulang Todo » di menu Rectangle menu atau menjalankan pintasan keyboard terkait."
+            "value" : "Saat dalam Mode Todo, Anda dapat menyegarkan tata letak Mode Todo dengan memilih \"Alur Ulang Todo » di menu Sill menu atau menjalankan pintasan keyboard terkait."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Durante la modalità In evidenza, puoi reimpostarla selezionando \"Reimposta In Evidenza\" nel menu di Rectangle o con l'abbreviazione da tastiera impostata."
+            "value" : "Durante la modalità In evidenza, puoi reimpostarla selezionando \"Reimposta In Evidenza\" nel menu di Sill o con l'abbreviazione da tastiera impostata."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Todoモードのウインドウ配置を復元するには、Todoモードのときに、Rectangleのメニューにある\"Todoモードを再設定\"を選択するか、指定されたキーボードショートカットを押します。"
+            "value" : "Todoモードのウインドウ配置を復元するには、Todoモードのときに、Sillのメニューにある\"Todoモードを再設定\"を選択するか、指定されたキーボードショートカットを押します。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Todo 모드를 사용하는 동안, Rectangle 메뉴에서 \"Todo 재배치\"를 클릭하거나 키보드 단축키를 사용해 Todo 모드 레이아웃을 새로고칠 수 있습니다."
+            "value" : "Todo 모드를 사용하는 동안, Sill 메뉴에서 \"Todo 재배치\"를 클릭하거나 키보드 단축키를 사용해 Todo 모드 레이아웃을 새로고칠 수 있습니다."
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kai įjungtas Todo režimas, galite atnaujinti Todo režimo išdėstymą pasirinkdami „Atnaujinti Todo“ Rectangle meniu arba įvykdę susietą klaviatūros trumpinį."
+            "value" : "Kai įjungtas Todo režimas, galite atnaujinti Todo režimo išdėstymą pasirinkdami „Atnaujinti Todo“ Sill meniu arba įvykdę susietą klaviatūros trumpinį."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Når du er i Gjøreliste-modus kan du oppdatere Gjøreliste-oppsettet ved å velge \"Flytt om på Gjøreliste\" i Rectangle-menyen eller ved å benytte definerte tastatursnarveger."
+            "value" : "Når du er i Gjøreliste-modus kan du oppdatere Gjøreliste-oppsettet ved å velge \"Flytt om på Gjøreliste\" i Sill-menyen eller ved å benytte definerte tastatursnarveger."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Rectangle menu or executing the associated keyboard shortcut."
+            "value" : "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Sill menu or executing the associated keyboard shortcut."
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Når du er i Gjereliste-modus kan du oppdatera Gjereliste-oppsettet ved å velja \"Flytt om på Gjereliste\" i Rectangle-menyen eller ved å nytta definerte tastatursnarvegar."
+            "value" : "Når du er i Gjereliste-modus kan du oppdatera Gjereliste-oppsettet ved å velja \"Flytt om på Gjereliste\" i Sill-menyen eller ved å nytta definerte tastatursnarvegar."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Rectangle menu or executing the associated keyboard shortcut."
+            "value" : "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Sill menu or executing the associated keyboard shortcut."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No Modo Tarefas, você pode atualizar o layout escolhendo \"Reorganizar Modo Tarefas\" no menu do Rectangle ou usando o atalho de teclado correspondente."
+            "value" : "No Modo Tarefas, você pode atualizar o layout escolhendo \"Reorganizar Modo Tarefas\" no menu do Sill ou usando o atalho de teclado correspondente."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Rectangle menu or executing the associated keyboard shortcut."
+            "value" : "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Sill menu or executing the associated keyboard shortcut."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Din Modul Todo, poți reactualiza aspectul Modului Todo selectând \"Reflow Todo\" în meniul Rectangle sau folosind scurtătura asociată acestuia."
+            "value" : "Din Modul Todo, poți reactualiza aspectul Modului Todo selectând \"Reflow Todo\" în meniul Sill sau folosind scurtătura asociată acestuia."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Если окна снова закрыли список дел, выберите в меню Rectangle «Освободить место для списка дел» или нажмите сочетание клавиш для этой команды."
+            "value" : "Если окна снова закрыли список дел, выберите в меню Sill «Освободить место для списка дел» или нажмите сочетание клавиш для этой команды."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "V Todo režime môžeš obnoviť rozloženie Todo režimu vyberom \"Preusporiadať Todo\" v Rectangle menu alebo pomocou príslušnej skratky."
+            "value" : "V Todo režime môžeš obnoviť rozloženie Todo režimu vyberom \"Preusporiadať Todo\" v Sill menu alebo pomocou príslušnej skratky."
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "När du är i Att göra-läget kan du uppdatera Att göra-layouten genom att välja \"Ordna om Att göra\" i Rectangle-menyn eller genom att använda tilldelat tangentbordsgenväg."
+            "value" : "När du är i Att göra-läget kan du uppdatera Att göra-layouten genom att välja \"Ordna om Att göra\" i Sill-menyn eller genom att använda tilldelat tangentbordsgenväg."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Todo Modu aktifken Rectangle menüsündeki  \"Todo'yu Yeniden Ayarla\" seçeneği ile veya tanımladığınız klavye kısayolu ile ekran düzenini tazeleyebilirsiniz."
+            "value" : "Todo Modu aktifken Sill menüsündeki  \"Todo'yu Yeniden Ayarla\" seçeneği ile veya tanımladığınız klavye kısayolu ile ekran düzenini tazeleyebilirsiniz."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Якщо вікна знову закрили список справ, виберіть у меню Rectangle «Звільнити місце для списку справ» або натисніть клавіатурне скорочення для цієї команди."
+            "value" : "Якщо вікна знову закрили список справ, виберіть у меню Sill «Звільнити місце для списку справ» або натисніть клавіатурне скорочення для цієї команди."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Khi ở chế độ Todo, bạn có thể làm mới bố cục của chế độ Todo bằng cách chọn \"Làm mới Todo\" trong menu của Rectangle hoặc ấn phím tắt tương ứng."
+            "value" : "Khi ở chế độ Todo, bạn có thể làm mới bố cục của chế độ Todo bằng cách chọn \"Làm mới Todo\" trong menu của Sill hoặc ấn phím tắt tương ứng."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在“待办模式”下，若要刷新待办模式布局，您可以从 Rectangle 菜单中选择“重新排列待办”，或使用对应的键盘快捷键。"
+            "value" : "在“待办模式”下，若要刷新待办模式布局，您可以从 Sill 菜单中选择“重新排列待办”，或使用对应的键盘快捷键。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在待辦模式下，若要重新整理待辦模式佈局，您可以從 Rectangle 選單中選擇「重新排列待辦」，或使用相應的鍵盤快速鍵。"
+            "value" : "在待辦模式下，若要重新整理待辦模式佈局，您可以從 Sill 選單中選擇「重新排列待辦」，或使用相應的鍵盤快速鍵。"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在待辦模式下，若要重新整理待辦模式佈局，你可以從Rectangle選單中選擇「重新排列待辦」，或使用相應的鍵盤快捷鍵"
+            "value" : "在待辦模式下，若要重新整理待辦模式佈局，你可以從Sill選單中選擇「重新排列待辦」，或使用相應的鍵盤快捷鍵"
           }
         }
       }

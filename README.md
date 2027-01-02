@@ -1,3 +1,15 @@
+# Sill
+
+Sill is a personal fork of [Rectangle](https://github.com/rxhanson/Rectangle) by Ryan Hanson (MIT License). It adds saved layouts, window stash and fill remaining.
+
+- The bundle ID is `com.ln.sill`, so in the commands here and in [TerminalCommands.md](TerminalCommands.md), replace `com.knollsoft.Rectangle` with `com.ln.sill`.
+- URL actions work with both `sill://` and `rectangle://`.
+- There are no automatic updates, because the official update feed would replace Sill with Rectangle.
+- `tools/rebrand.py OLD NEW` changes the visible name. After merging upstream changes, run `tools/rebrand.py Rectangle Sill`.
+- Exported settings leave out window titles from saved layouts; imported layouts match windows by app and position.
+
+The rest of this document comes from Rectangle.
+
 # Rectangle
 
 English | [简体中文](README.zh-Hans.md)

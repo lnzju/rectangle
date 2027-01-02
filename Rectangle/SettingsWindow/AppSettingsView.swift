@@ -36,7 +36,7 @@ struct AppSettingsView: View {
                 Toggle("Hide menu bar icon", isOn: $viewModel.hideMenuBarIcon)
 
                 if viewModel.hideMenuBarIcon {
-                    Text("When the menu bar icon is hidden, relaunch Rectangle from Finder to open")
+                    Text("When the menu bar icon is hidden, relaunch Sill from Finder to open")
                         .font(.caption)
                         .foregroundColor(.secondary)
                 }
@@ -44,15 +44,19 @@ struct AppSettingsView: View {
             
             Section {
                 HStack {
-                    Button(viewModel.hasPendingUpdate ? "Update Available…" : "Check for Updates…") {
-                        viewModel.checkForUpdates()
+                    if viewModel.canCheckForUpdates {
+                        Button(viewModel.hasPendingUpdate ? "Update Available…" : "Check for Updates…") {
+                            viewModel.checkForUpdates()
+                        }
                     }
                     Spacer()
                     Text(viewModel.versionString)
                         .foregroundColor(.secondary)
                         .font(.callout)
                 }
-                Toggle("Check for updates automatically", isOn: $viewModel.checkForUpdatesAutomatically)
+                if viewModel.canCheckForUpdates {
+                    Toggle("Check for updates automatically", isOn: $viewModel.checkForUpdatesAutomatically)
+                }
             }
 
             Section {

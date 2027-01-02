@@ -71,6 +71,8 @@ final class AppSettingsViewModel {
         self.allowAnyShortcut = Defaults.allowAnyShortcut.enabled
     }
 
+    let canCheckForUpdates = AppDelegate.instance.updaterController != nil
+
     func checkForUpdates() {
         AppDelegate.instance.updaterController?.checkForUpdates(nil)
     }

@@ -10,7 +10,9 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     private let accessibilityAuthorization = AccessibilityAuthorization()
     private let statusItem = RectangleStatusItem.instance
     static let windowHistory = WindowHistory()
-    var updaterController: SPUStandardUpdaterController!
+    /// Nil without an update feed in Info.plist. This build has none: the official
+    /// Rectangle feed would replace the app with the original.
+    var updaterController: SPUStandardUpdaterController?
     var hasPendingUpdate = false {
         didSet {
             Notification.Name.updateAvailability.post()
@@ -79,7 +81,11 @@ class AppDelegate: NSObject, NSApplicationDelegate {
 
         NotificationCenter.default.addObserver(self, selector: #selector(rebuildMenu), name: .showAdditionalSizesInMenuChanged, object: nil)
 
-        updaterController = SPUStandardUpdaterController(updaterDelegate: nil, userDriverDelegate: self)
+        if Bundle.main.object(forInfoDictionaryKey: "SUFeedURL") != nil {
+            updaterController = SPUStandardUpdaterController(updaterDelegate: nil, userDriverDelegate: self)
+        } else {
+            updatesMenuItem.isHidden = true
+        }
         
         checkAutoCheckForUpdates()
         
@@ -157,7 +163,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     }
 
     func checkAutoCheckForUpdates() {
-        updaterController.updater.automaticallyChecksForUpdates = Defaults.SUEnableAutomaticChecks.enabled
+        updaterController?.updater.automaticallyChecksForUpdates = Defaults.SUEnableAutomaticChecks.enabled
     }
 
     func reloadWindowManagementAfterImport() {
@@ -207,7 +213,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         for app in runningApps {
             guard let bundleId = app.bundleIdentifier else { continue }
             if let conflictingAppName = conflictingAppsIds[bundleId] {
-                AlertUtil.oneButtonAlert(question: "Potential window manager conflict: \(conflictingAppName)", text: "Since \(conflictingAppName) might have some overlapping behavior with Rectangle, it's recommended that you either disable or quit \(conflictingAppName).")
+                AlertUtil.oneButtonAlert(question: "Potential window manager conflict: \(conflictingAppName)", text: "Since \(conflictingAppName) might have some overlapping behavior with Sill, it's recommended that you either disable or quit \(conflictingAppName).")
                 break
             }
         }
@@ -261,7 +267,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         let displayNameString = displayNames.joined(separator: "\n")
         
         if !problemBundles.isEmpty {
-            AlertUtil.oneButtonAlert(question: "Known issues with installed applications", text: "\(displayNameString)\n\nThese applications have issues with the drag to screen edge to snap functionality in Rectangle.\n\nYou can either ignore the applications using the menu item in Rectangle, or disable drag to screen edge snapping in Rectangle preferences.")
+            AlertUtil.oneButtonAlert(question: "Known issues with installed applications", text: "\(displayNameString)\n\nThese applications have issues with the drag to screen edge to snap functionality in Sill.\n\nYou can either ignore the applications using the menu item in Sill, or disable drag to screen edge snapping in Sill preferences.")
             Defaults.notifiedOfProblemApps.enabled = true
         }
     }
@@ -322,7 +328,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     }
     
     @IBAction func checkForUpdates(_ sender: Any) {
-        updaterController.checkForUpdates(sender)
+        updaterController?.checkForUpdates(sender)
     }
     
     @IBAction func authorizeAccessibility(_ sender: Any) {
@@ -674,8 +680,8 @@ extension AppDelegate {
                 }
                 let alert = NSAlert()
                 alert.alertStyle = .warning
-                alert.messageText = String(localized: "Allow Rectangle URL action?")
-                alert.informativeText = String(localized: "An external source asked Rectangle to perform \"\(action)\" on app bundle id \"\(bundleId)\". Allow?")
+                alert.messageText = String(localized: "Allow Sill URL action?")
+                alert.informativeText = String(localized: "An external source asked Sill to perform \"\(action)\" on app bundle id \"\(bundleId)\". Allow?")
                 alert.addButton(withTitle: String(localized: "Allow"))
                 alert.addButton(withTitle: String(localized: "Cancel"))
                 NSApp.activate(ignoringOtherApps: true)
