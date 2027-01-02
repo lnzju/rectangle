@@ -68,7 +68,7 @@ class MultiWindowManager {
                 LayoutManager.restore(slot)
             }
             return true
-        case .stashLeft, .stashRight, .stashTop, .stashBottom:
+        case .stashLeft, .stashRight, .stashBottom:
             if let edge = StashEdge.edge(for: parameters.action) {
                 StashManager.stash(edge, windowElement: parameters.windowElement)
             }

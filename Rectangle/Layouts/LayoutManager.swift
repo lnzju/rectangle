@@ -4,7 +4,7 @@ import Cocoa
 
 enum LayoutManager {
 
-    private static var lastRestoredSlot: LayoutSlot?
+    private static var knownScreens = [SavedScreen]()
     private static var screenObserver: NSObjectProtocol?
     private static var pendingRestore: DispatchWorkItem?
 
@@ -18,27 +18,29 @@ enum LayoutManager {
 
     static func start() {
         guard screenObserver == nil else { return }
+        knownScreens = currentScreens()
         screenObserver = NotificationCenter.default.addObserver(
             forName: NSApplication.didChangeScreenParametersNotification,
             object: nil,
             queue: .main
         ) { _ in
+            // Dock and menu bar changes post this too; only act when displays change.
+            let screens = currentScreens()
+            guard screens != knownScreens else { return }
+            knownScreens = screens
             scheduleDisplayRestore()
         }
     }
 
     static func save(_ slot: LayoutSlot) {
-        let windows = ordinaryWindows()
+        let windows = ordinaryWindows().filter { !StashManager.isStashed($0) }
         guard !windows.isEmpty else {
             NSSound.beep()
             Logger.log("No windows to save in layout \(slot.rawValue)")
             return
         }
 
-        let screens = NSScreen.screens.compactMap { screen -> SavedScreen? in
-            guard let displayID = displayID(for: screen) else { return nil }
-            return SavedScreen(displayID: displayID, frame: screen.frame.screenFlipped)
-        }
+        let screens = currentScreens()
 
         let placements = windows.compactMap { window -> SavedWindowPlacement? in
             guard let bundleIdentifier = window.bundleIdentifier, !bundleIdentifier.isEmpty else { return nil }
@@ -49,7 +51,8 @@ enum LayoutManager {
                 title: window.title ?? "",
                 frame: window.frame,
                 displayID: displayID,
-                screenFrame: screen.frame.screenFlipped
+                screenFrame: screen.frame.screenFlipped,
+                displayUUID: screen.freeformDisplayID
             )
         }
 
@@ -59,13 +62,14 @@ enum LayoutManager {
         }
 
         defaultFor(slot).typedValue = SavedLayout(windows: placements, screens: screens)
+        Defaults.lastLayoutSlot.value = slot.rawValue
         Logger.log("Saved layout \(slot.rawValue) with \(placements.count) windows")
     }
 
     @discardableResult
-    static func restore(_ slot: LayoutSlot) -> Bool {
+    static func restore(_ slot: LayoutSlot, automatic: Bool = false) -> Bool {
         guard let layout = defaultFor(slot).typedValue, !layout.windows.isEmpty else {
-            NSSound.beep()
+            if !automatic { NSSound.beep() }
             Logger.log("Layout \(slot.rawValue) is empty")
             return false
         }
@@ -83,35 +87,46 @@ enum LayoutManager {
 
         let assignments = LayoutGeometry.assignments(placements: layout.windows, candidates: candidates)
         guard !assignments.isEmpty else {
-            NSSound.beep()
+            if !automatic { NSSound.beep() }
             Logger.log("No open windows matched layout \(slot.rawValue)")
             return false
         }
 
         for (placementIndex, candidateIndex) in assignments {
-            let placement = layout.windows[placementIndex]
             let window = windows[candidateIndex]
-            let target = targetFrame(for: placement)
-            window.setFrame(target)
-            if let windowId = window.getWindowId() {
-                AppDelegate.windowHistory.restoreRects[windowId] = placement.frame
-                AppDelegate.windowHistory.recordAction(
-                    windowId: windowId,
-                    resultingRect: window.frame,
-                    action: slot.restoreAction,
-                    subAction: nil
-                )
-            }
+            StashManager.forget(window)
+            place(window, at: targetFrame(for: layout.windows[placementIndex]), action: slot.restoreAction)
         }
 
-        lastRestoredSlot = slot
+        Defaults.lastLayoutSlot.value = slot.rawValue
         Logger.log("Restored layout \(slot.rawValue), matched \(assignments.count) of \(layout.windows.count) windows")
         return true
     }
 
+    /// Move a window and record where it was, so Restore can undo the move.
+    static func place(_ window: AccessibilityElement, at frame: CGRect, action: WindowAction) {
+        let original = window.frame
+        let id = window.getWindowId()
+        window.setFrame(frame)
+        guard let id else { return }
+        rememberRestoreRect(id: id, original: original)
+        AppDelegate.windowHistory.recordAction(windowId: id, resultingRect: window.frame, action: action,
+                                               subAction: nil, incrementCount: false)
+    }
+
+    static func rememberRestoreRect(id: CGWindowID, original: CGRect) {
+        let history = AppDelegate.windowHistory
+        if history.restoreRects[id] == nil || history.lastRectangleActions[id]?.rect != original {
+            history.restoreRects[id] = original
+        }
+    }
+
     static func ordinaryWindows() -> [AccessibilityElement] {
-        AccessibilityElement.getAllWindowElements().filter { window in
-            window.isWindow == true
+        let visible = WindowUtil.getWindowList(forceRefresh: true)
+        let visibleIds = Set(visible.map(\.id))
+        return AccessibilityElement.getAllWindowElements(from: visible).filter { window in
+            if let id = window.windowId, !visibleIds.contains(id) { return false }
+            return window.isWindow == true
                 && window.isSheet != true
                 && window.isMinimized != true
                 && window.isHidden != true
@@ -123,25 +138,36 @@ enum LayoutManager {
         }
     }
 
-    private static func targetFrame(for placement: SavedWindowPlacement) -> CGRect {
-        if let screen = NSScreen.screens.first(where: { displayID(for: $0) == placement.displayID }) {
-            return LayoutGeometry.mappedFrame(
-                placement.frame,
-                from: placement.screenFrame,
-                to: screen.frame.screenFlipped
-            )
-        }
-        let fallback = NSScreen.main ?? NSScreen.screens.first
-        guard let fallback else { return placement.frame }
-        return LayoutGeometry.mappedFrame(
-            placement.frame,
-            from: placement.screenFrame,
-            to: fallback.adjustedVisibleFrame().screenFlipped
-        )
+    static func screen(containing frame: CGRect) -> NSScreen? {
+        let screens = NSScreen.screens
+        return LayoutGeometry.screenIndex(containing: frame, screens: screens.map { $0.frame.screenFlipped })
+            .map { screens[$0] }
     }
 
-    private static func screen(containing frame: CGRect) -> NSScreen? {
-        NSScreen.screens.first { $0.frame.screenFlipped.intersects(frame) }
+    private static func currentScreens() -> [SavedScreen] {
+        NSScreen.screens.compactMap { screen in
+            guard let displayID = displayID(for: screen) else { return nil }
+            return SavedScreen(displayID: displayID, frame: screen.frame, displayUUID: screen.freeformDisplayID)
+        }
+    }
+
+    private static func targetFrame(for placement: SavedWindowPlacement) -> CGRect {
+        let match = NSScreen.screens.first { screen in
+            if let uuid = placement.displayUUID { return screen.freeformDisplayID == uuid }
+            return displayID(for: screen) == placement.displayID
+        }
+        if let match {
+            return LayoutGeometry.mappedFrame(placement.frame, from: placement.screenFrame,
+                                              to: match.frame.screenFlipped)
+        }
+        guard let fallback = NSScreen.main ?? NSScreen.screens.first else { return placement.frame }
+        let visible = fallback.freeformWorkArea().screenFlipped
+        var frame = LayoutGeometry.mappedFrame(placement.frame, from: placement.screenFrame, to: visible)
+        frame.size.width = min(frame.width, visible.width)
+        frame.size.height = min(frame.height, visible.height)
+        frame.origin.x = max(visible.minX, min(frame.minX, visible.maxX - frame.width))
+        frame.origin.y = max(visible.minY, min(frame.minY, visible.maxY - frame.height))
+        return frame
     }
 
     private static func displayID(for screen: NSScreen) -> UInt32? {
@@ -149,12 +175,14 @@ enum LayoutManager {
     }
 
     private static func scheduleDisplayRestore() {
-        guard Defaults.restoreLayoutOnDisplayChange.enabled, let slot = lastRestoredSlot else { return }
+        guard Defaults.restoreLayoutOnDisplayChange.enabled,
+              let slot = LayoutSlot(rawValue: Defaults.lastLayoutSlot.value) else { return }
         pendingRestore?.cancel()
         let work = DispatchWorkItem {
-            restore(slot)
+            restore(slot, automatic: true)
         }
         pendingRestore = work
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.6, execute: work)
+        // macOS rearranges windows itself for a moment after displays change.
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.5, execute: work)
     }
 }

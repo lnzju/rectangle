@@ -12,8 +12,14 @@ enum FillRemainingCalculation {
         let bounds = screen.insetBy(dx: gap, dy: gap)
         guard bounds.width > 0, bounds.height > 0 else { return window }
 
+        // A window that largely overlaps this one is stacked with it, so it isn't a neighbour.
         let blockers = obstacles.filter { obstacle in
-            !obstacle.isNull && obstacle.width > 1 && obstacle.height > 1 && !window.contains(obstacle)
+            guard !obstacle.isNull, obstacle.width > 1, obstacle.height > 1 else { return false }
+            let overlap = obstacle.intersection(window)
+            guard !overlap.isNull, overlap.width > 1, overlap.height > 1 else { return true }
+            let share = min(overlap.width / min(window.width, obstacle.width),
+                            overlap.height / min(window.height, obstacle.height))
+            return share <= 0.25
         }
 
         var left = bounds.minX
@@ -23,10 +29,12 @@ enum FillRemainingCalculation {
                 left = max(left, obstacle.maxX + gap)
             } else if obstacle.minX >= window.maxX - 1 {
                 right = min(right, obstacle.minX - gap)
-            } else if obstacle.midX < window.midX {
-                left = max(left, obstacle.maxX + gap)
-            } else {
-                right = min(right, obstacle.minX - gap)
+            } else if trimsHorizontally(window, obstacle) {
+                if obstacle.midX < window.midX {
+                    left = max(left, obstacle.maxX + gap)
+                } else {
+                    right = min(right, obstacle.minX - gap)
+                }
             }
         }
 
@@ -43,10 +51,12 @@ enum FillRemainingCalculation {
                 top = max(top, obstacle.maxY + gap)
             } else if obstacle.minY >= window.maxY - 1 {
                 bottom = min(bottom, obstacle.minY - gap)
-            } else if obstacle.midY < window.midY {
-                top = max(top, obstacle.maxY + gap)
-            } else {
-                bottom = min(bottom, obstacle.minY - gap)
+            } else if overlapsHorizontally(window, obstacle) {
+                if obstacle.midY < window.midY {
+                    top = max(top, obstacle.maxY + gap)
+                } else {
+                    bottom = min(bottom, obstacle.minY - gap)
+                }
             }
         }
 
@@ -55,6 +65,12 @@ enum FillRemainingCalculation {
             frame.size.height = bottom - top
         }
         return frame
+    }
+
+    /// Resolve a slight overlap along the axis where it is shallower.
+    private static func trimsHorizontally(_ window: CGRect, _ obstacle: CGRect) -> Bool {
+        let overlap = obstacle.intersection(window)
+        return overlap.width / min(window.width, obstacle.width) <= overlap.height / min(window.height, obstacle.height)
     }
 
     private static func overlapsVertically(_ lhs: CGRect, _ rhs: CGRect) -> Bool {
@@ -70,6 +86,7 @@ enum FillRemainingManager {
     static func execute(windowElement: AccessibilityElement?) {
         guard let window = windowElement ?? AccessibilityElement.getFrontWindowElement(),
               window.isWindow == true,
+              window.isFullScreen != true,
               !window.frame.isNull,
               let screen = ScreenDetection().detectScreens(using: window)?.currentScreen
         else {
@@ -77,19 +94,18 @@ enum FillRemainingManager {
             return
         }
 
-        let screenFrame = screen.adjustedVisibleFrame(true).screenFlipped
+        let screenFrame = screen.adjustedVisibleFrame().screenFlipped
         let obstacles = LayoutManager.ordinaryWindows()
-            .filter { $0 != window && $0.frame.intersects(screen.frame.screenFlipped) }
+            .filter { $0 != window && !StashManager.isStashed($0) }
             .map(\.frame)
+            .filter { $0.intersects(screenFrame) }
         let filled = FillRemainingCalculation.filledFrame(
             window: window.frame,
             screen: screenFrame,
             obstacles: obstacles,
             gap: Defaults.gapSize.cgFloat
         )
-        window.setFrame(filled)
-        if let windowId = window.getWindowId() {
-            AppDelegate.windowHistory.recordAction(windowId: windowId, resultingRect: window.frame, action: .fillRemaining, subAction: nil)
-        }
+        StashManager.forget(window)
+        LayoutManager.place(window, at: filled, action: .fillRemaining)
     }
 }

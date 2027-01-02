@@ -257,7 +257,7 @@ struct BehaviorSettingsView: View {
                         Text("Stash hides the focused window at a screen edge, leaving a small strip. Move the pointer onto that strip to bring the window back, and move it away to hide it again. Repeating the same stash shortcut also brings the window back.")
                             .font(.caption)
                             .foregroundColor(.secondary)
-                        ForEach([WindowAction.stashLeft, .stashRight, .stashTop, .stashBottom, .unstash, .fillRemaining], id: \.rawValue) { action in
+                        ForEach([WindowAction.stashLeft, .stashRight, .stashBottom, .unstash, .fillRemaining], id: \.rawValue) { action in
                             HStack {
                                 Text(action.displayName ?? action.name)
                                 Spacer()

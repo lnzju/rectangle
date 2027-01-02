@@ -115,6 +115,7 @@ class Defaults {
     static let layoutTwo = JSONDefault<SavedLayout>(key: "savedLayoutTwo")
     static let layoutThree = JSONDefault<SavedLayout>(key: "savedLayoutThree")
     static let restoreLayoutOnDisplayChange = BoolDefault(key: "restoreLayoutOnDisplayChange")
+    static let lastLayoutSlot = IntDefault(key: "lastLayoutSlot")
     static let stashedWindows = JSONDefault<[StashRecord]>(key: "stashedWindows")
     static let stashPeekSize = FloatDefault(key: "stashPeekSize", defaultValue: 12)
     static let horizontalSplitRatio = FloatDefault(key: "horizontalSplitRatio", defaultValue: 50)
@@ -251,7 +252,7 @@ class Defaults {
         layoutTwo,
         layoutThree,
         restoreLayoutOnDisplayChange,
-        stashedWindows,
+        lastLayoutSlot,
         stashPeekSize,
         horizontalSplitRatio,
         verticalSplitRatio,

@@ -36,6 +36,7 @@ enum LayoutSlot: Int, CaseIterable, Codable {
 struct SavedScreen: Codable, Equatable {
     var displayID: UInt32
     var frame: CGRect
+    var displayUUID: UUID? = nil
 }
 
 struct SavedWindowPlacement: Codable, Equatable {
@@ -44,6 +45,8 @@ struct SavedWindowPlacement: Codable, Equatable {
     var frame: CGRect
     var displayID: UInt32
     var screenFrame: CGRect
+    /// Stays the same when a display reconnects, unlike `displayID`.
+    var displayUUID: UUID? = nil
 }
 
 struct SavedLayout: Codable, Equatable {
@@ -84,32 +87,36 @@ enum LayoutGeometry {
     /// Exact app-and-title matches win. Remaining windows of the same app take
     /// the closest unused candidate, so a renamed document still lands nearby.
     static func assignments(placements: [SavedWindowPlacement], candidates: [LayoutCandidate]) -> [Int: Int] {
-        var unused = Set(candidates.map(\.index))
-        var result = [Int: Int]()
-
+        var pairs = [(placement: Int, candidate: Int, distance: CGFloat, sameTitle: Bool)]()
         for (placementIndex, placement) in placements.enumerated() {
-            guard let match = candidates.first(where: {
-                unused.contains($0.index)
-                    && $0.bundleIdentifier == placement.bundleIdentifier
-                    && !$0.title.isEmpty
-                    && $0.title == placement.title
-            }) else { continue }
-            result[placementIndex] = match.index
-            unused.remove(match.index)
-        }
-
-        for (placementIndex, placement) in placements.enumerated() where result[placementIndex] == nil {
-            let sameApp = candidates.filter {
-                unused.contains($0.index) && $0.bundleIdentifier == placement.bundleIdentifier
+            for candidate in candidates where candidate.bundleIdentifier == placement.bundleIdentifier {
+                pairs.append((placementIndex, candidate.index, distance(candidate.frame, placement.frame),
+                              !candidate.title.isEmpty && candidate.title == placement.title))
             }
-            guard let match = sameApp.min(by: { distance($0.frame, placement.frame) < distance($1.frame, placement.frame) }) else {
-                continue
-            }
-            result[placementIndex] = match.index
-            unused.remove(match.index)
         }
+        // Closest pairs first, so one window can't take a neighbour's better match.
+        pairs.sort { ($0.distance, $0.placement, $0.candidate) < ($1.distance, $1.placement, $1.candidate) }
 
+        var used = Set<Int>()
+        var result = [Int: Int]()
+        for pair in pairs.filter({ $0.sameTitle }) + pairs.filter({ !$0.sameTitle })
+        where result[pair.placement] == nil && !used.contains(pair.candidate) {
+            result[pair.placement] = pair.candidate
+            used.insert(pair.candidate)
+        }
         return result
+    }
+
+    /// Index of the screen holding most of `frame`.
+    static func screenIndex(containing frame: CGRect, screens: [CGRect]) -> Int? {
+        var best: (index: Int, area: CGFloat)?
+        for (index, screen) in screens.enumerated() {
+            let overlap = frame.intersection(screen)
+            guard !overlap.isNull else { continue }
+            let area = overlap.width * overlap.height
+            if area > (best?.area ?? 0) { best = (index, area) }
+        }
+        return best?.index
     }
 
     private static func distance(_ lhs: CGRect, _ rhs: CGRect) -> CGFloat {

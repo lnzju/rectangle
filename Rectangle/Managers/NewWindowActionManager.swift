@@ -300,7 +300,7 @@ enum NewWindowActionPolicy {
         .cycleStackedWindows, .cycleStackedWindowsBackward, .stackAll, .leftTodo, .rightTodo, .restore,
         .saveLayoutOne, .saveLayoutTwo, .saveLayoutThree,
         .restoreLayoutOne, .restoreLayoutTwo, .restoreLayoutThree,
-        .stashLeft, .stashRight, .stashTop, .stashBottom, .unstash, .fillRemaining
+        .stashLeft, .stashRight, .stashBottom, .unstash, .fillRemaining
     ]
 
     /// The single-window action a `newWindowAction` value names: the URL-scheme form

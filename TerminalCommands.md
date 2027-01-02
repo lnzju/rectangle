@@ -735,13 +735,13 @@ defaults write com.knollsoft.Rectangle doubleClickTitleBarIgnoredApps -string "[
 
 ## Change the stashed-window peek
 
-A stashed window leaves this many points visible at the screen edge. The default is 12.
+A stashed window leaves this many points visible at the screen edge. The default is 12. At the bottom edge macOS keeps at least the title bar visible.
 
 ```bash
 defaults write com.knollsoft.Rectangle stashPeekSize -float 12
 ```
 
-Restore the most recently restored layout after a display is connected or disconnected:
+Restore the most recently saved or restored layout after a display is connected or disconnected:
 
 ```bash
 defaults write com.knollsoft.Rectangle restoreLayoutOnDisplayChange -bool true
