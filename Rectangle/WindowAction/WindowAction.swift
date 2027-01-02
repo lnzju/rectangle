@@ -210,7 +210,7 @@ enum WindowAction: Int, Codable {
                          cycleStackedWindows, cycleStackedWindowsBackward,
                          freeformOne, freeformTwo, freeformThree, freeformFour,
                          saveLayoutOne, restoreLayoutOne, saveLayoutTwo, restoreLayoutTwo, saveLayoutThree, restoreLayoutThree,
-                         stashLeft, stashRight, stashTop, stashBottom, unstash, fillRemaining
+                         stashLeft, stashRight, stashBottom, unstash, fillRemaining
     ]
 
     func post() {
