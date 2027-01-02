@@ -88,24 +88,29 @@ enum FillRemainingManager {
               window.isWindow == true,
               window.isFullScreen != true,
               !window.frame.isNull,
+              // A fixed-size window would only jump to the corner of the free space.
+              window.isResizable(),
               let screen = ScreenDetection().detectScreens(using: window)?.currentScreen
         else {
             NSSound.beep()
             return
         }
 
-        let screenFrame = screen.adjustedVisibleFrame().screenFlipped
+        let current = window.logicalFrame
+        let screenFrame = screen.adjustedVisibleFrame(TodoManager.isTodoWindow(window)).screenFlipped
         let obstacles = LayoutManager.ordinaryWindows()
             .filter { $0 != window && !StashManager.isStashed($0) }
             .map(\.frame)
             .filter { $0.intersects(screenFrame) }
         let filled = FillRemainingCalculation.filledFrame(
-            window: window.frame,
+            window: current,
             screen: screenFrame,
             obstacles: obstacles,
             gap: Defaults.gapSize.cgFloat
         )
-        StashManager.forget(window)
-        LayoutManager.place(window, at: filled, action: .fillRemaining)
+        WindowAnimator.shared.interrupt([window]) {
+            StashManager.forget(window)
+            LayoutManager.place(window, from: current, at: filled, action: .fillRemaining)
+        }
     }
 }

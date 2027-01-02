@@ -119,6 +119,15 @@ final class StashGeometryTests: XCTestCase {
         XCTAssertFalse(StashGeometry.spillsOntoOtherScreen(right, screen: screen, screens: [screen, neighbour]))
     }
 
+    func testSavedFrameOnAMissingDisplayMovesBackIntoView() {
+        let onMissingDisplay = CGRect(x: 2000, y: 100, width: 400, height: 300)
+        XCTAssertEqual(StashGeometry.reachableFrame(onMissingDisplay, screens: [screen], visible: screen),
+                       CGRect(x: 1040, y: 100, width: 400, height: 300))
+        XCTAssertEqual(StashGeometry.reachableFrame(window, screens: [screen], visible: screen), window)
+        let tooBig = CGRect(x: 3000, y: 2000, width: 1600, height: 1000)
+        XCTAssertEqual(StashGeometry.reachableFrame(tooBig, screens: [screen], visible: screen).origin, screen.origin)
+    }
+
     func testMostlyOffscreenWindowIsDetected() {
         let screens = [screen]
         XCTAssertFalse(StashGeometry.isMostlyOffscreen(window, screens: screens))
@@ -174,6 +183,20 @@ final class NewWindowActionFeatureTests: XCTestCase {
         for key in ["savedLayoutOne", "savedLayoutTwo", "savedLayoutThree", "restoreLayoutOnDisplayChange", "lastLayoutSlot", "stashPeekSize"] {
             XCTAssertTrue(keys.contains(key), key)
         }
+    }
+
+    func testExportedLayoutsLeaveOutWindowTitles() throws {
+        let saved = Defaults.layoutOne.typedValue
+        defer { Defaults.layoutOne.typedValue = saved }
+        let placement = SavedWindowPlacement(bundleIdentifier: "com.example.mail", title: "Private subject",
+                                             frame: CGRect(x: 1, y: 2, width: 3, height: 4), displayID: 1, screenFrame: .zero)
+        Defaults.layoutOne.typedValue = SavedLayout(windows: [placement], screens: [])
+
+        let json = try XCTUnwrap(Defaults.encoded())
+        XCTAssertFalse(json.contains("Private subject"))
+        XCTAssertTrue(json.contains("com.example.mail"))
+        XCTAssertEqual(Defaults.layoutOne.typedValue?.windows.first?.title, "Private subject")
+        XCTAssertFalse(json.contains("stashedWindows"))
     }
 
     func testNewActionsHaveUrlNames() {

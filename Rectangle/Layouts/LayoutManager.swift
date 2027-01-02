@@ -92,10 +92,15 @@ enum LayoutManager {
             return false
         }
 
-        for (placementIndex, candidateIndex) in assignments {
-            let window = windows[candidateIndex]
-            StashManager.forget(window)
-            place(window, at: targetFrame(for: layout.windows[placementIndex]), action: slot.restoreAction)
+        let moves = assignments.map { placementIndex, candidateIndex in
+            (window: windows[candidateIndex], original: windows[candidateIndex].logicalFrame,
+             target: targetFrame(for: layout.windows[placementIndex]))
+        }
+        WindowAnimator.shared.interrupt(moves.map(\.window)) {
+            for move in moves {
+                StashManager.forget(move.window)
+                place(move.window, from: move.original, at: move.target, action: slot.restoreAction)
+            }
         }
 
         Defaults.lastLayoutSlot.value = slot.rawValue
@@ -104,8 +109,7 @@ enum LayoutManager {
     }
 
     /// Move a window and record where it was, so Restore can undo the move.
-    static func place(_ window: AccessibilityElement, at frame: CGRect, action: WindowAction) {
-        let original = window.frame
+    static func place(_ window: AccessibilityElement, from original: CGRect, at frame: CGRect, action: WindowAction) {
         let id = window.getWindowId()
         window.setFrame(frame)
         guard let id else { return }

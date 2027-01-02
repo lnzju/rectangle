@@ -112,6 +112,13 @@ final class WindowAnimator {
         guard active?.element == element else { return }
         cancel()
     }
+    /// Stops any animation of these windows, then runs `body` once its last write has landed,
+    /// so a frame set directly isn't overwritten. Read `logicalFrame` before calling this.
+    func interrupt(_ elements: [AccessibilityElement], then body: @escaping () -> Void) {
+        guard elements.contains(where: { destination(for: $0) != nil }) else { body(); return }
+        elements.forEach { cancel(for: $0) }
+        afterPendingWrites(body)
+    }
     func cancel() {
         generation &+= 1
         guard let previous = active else { return }

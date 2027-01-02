@@ -52,6 +52,14 @@ struct SavedWindowPlacement: Codable, Equatable {
 struct SavedLayout: Codable, Equatable {
     var windows: [SavedWindowPlacement]
     var screens: [SavedScreen]
+
+    /// For exported settings, which people share: window titles can name documents, pages and people.
+    /// Without titles, windows still match by app and position.
+    var withoutTitles: SavedLayout {
+        var copy = self
+        for index in copy.windows.indices { copy.windows[index].title = "" }
+        return copy
+    }
 }
 
 struct LayoutCandidate: Equatable {

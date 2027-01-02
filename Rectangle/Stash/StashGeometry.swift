@@ -85,6 +85,16 @@ enum StashGeometry {
         return visible < total * 0.5
     }
 
+    /// A frame to put a window back at. A saved frame can lie on a display that is gone,
+    /// in which case the window goes inside `visible`, with its top-left corner in view.
+    static func reachableFrame(_ frame: CGRect, screens: [CGRect], visible: CGRect) -> CGRect {
+        guard isMostlyOffscreen(frame, screens: screens) else { return frame }
+        var fitted = frame
+        fitted.origin.x = clamped(frame.minX, min: visible.minX, max: visible.maxX - frame.width)
+        fitted.origin.y = clamped(frame.minY, min: visible.minY, max: visible.maxY - frame.height)
+        return fitted
+    }
+
     static func framesMatch(_ lhs: CGRect, _ rhs: CGRect, tolerance: CGFloat = 8) -> Bool {
         guard !lhs.isNull, !rhs.isNull else { return false }
         return abs(lhs.minX - rhs.minX) <= tolerance && abs(lhs.minY - rhs.minY) <= tolerance

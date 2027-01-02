@@ -51,7 +51,7 @@ enum StashManager {
         for record in Defaults.stashedWindows.typedValue ?? [] {
             guard let window = AccessibilityElement.getWindowElement(record.windowId), window.pid == record.pid,
                   StashGeometry.isMostlyOffscreen(window.frame, screens: screenFrames) else { continue }
-            window.setFrame(record.restoredFrame)
+            window.setFrame(reachable(record.restoredFrame, for: window))
         }
         Defaults.stashedWindows.typedValue = nil
 
@@ -80,6 +80,13 @@ enum StashManager {
             NSSound.beep()
             return
         }
+        let current = window.logicalFrame
+        WindowAnimator.shared.interrupt([window]) {
+            stash(edge, window: window, id: id, current: current)
+        }
+    }
+
+    private static func stash(_ edge: StashEdge, window: AccessibilityElement, id: CGWindowID, current: CGRect) {
         prune()
         let existing = entry(for: window)
         if let existing, existing.edge == edge {
@@ -87,7 +94,7 @@ enum StashManager {
             return
         }
 
-        let restored = existing?.restoredFrame ?? window.frame
+        let restored = existing?.restoredFrame ?? current
         guard let screen = LayoutManager.screen(containing: restored) ?? NSScreen.main else {
             NSSound.beep()
             return
@@ -130,13 +137,8 @@ enum StashManager {
             return
         }
 
-        if let window, StashGeometry.isMostlyOffscreen(window.frame, screens: screenFrames),
-           let screen = LayoutManager.screen(containing: window.frame) ?? NSScreen.main {
-            var frame = window.frame
-            let visible = screen.freeformWorkArea().screenFlipped
-            frame.origin.x = max(visible.minX, min(frame.minX, visible.maxX - frame.width))
-            frame.origin.y = max(visible.minY, min(frame.minY, visible.maxY - frame.height))
-            window.setFrame(frame)
+        if let window, StashGeometry.isMostlyOffscreen(window.frame, screens: screenFrames) {
+            window.setFrame(reachable(window.frame, for: window))
             AppDelegate.windowHistory.recordAction(windowId: window.getWindowId(), resultingRect: window.frame,
                                                    action: .unstash, subAction: nil)
             return
@@ -153,6 +155,12 @@ enum StashManager {
     }
 
     private static var screenFrames: [CGRect] { NSScreen.screens.map { $0.frame.screenFlipped } }
+
+    private static func reachable(_ frame: CGRect, for window: AccessibilityElement) -> CGRect {
+        guard let screen = LayoutManager.screen(containing: frame) ?? LayoutManager.screen(containing: window.frame)
+                ?? NSScreen.main ?? NSScreen.screens.first else { return frame }
+        return StashGeometry.reachableFrame(frame, screens: screenFrames, visible: screen.freeformWorkArea().screenFlipped)
+    }
 
     private static func targetWindow(_ windowElement: AccessibilityElement?) -> AccessibilityElement? {
         let window = windowElement ?? AccessibilityElement.getFrontWindowElement()
@@ -211,7 +219,7 @@ enum StashManager {
     }
 
     private static func release(_ entry: Stashed) {
-        entry.window.setFrame(entry.restoredFrame)
+        entry.window.setFrame(reachable(entry.restoredFrame, for: entry.window))
         recordHistory(entry, action: .unstash)
         remove(entry)
     }

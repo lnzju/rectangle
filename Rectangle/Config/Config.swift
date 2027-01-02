@@ -28,6 +28,10 @@ extension Defaults {
         for exportableDefault in Defaults.array {
             codableDefaults[exportableDefault.key] = exportableDefault.toCodable()
         }
+        for layout in [layoutOne, layoutTwo, layoutThree] {
+            guard let data = layout.typedValue.flatMap({ try? JSONEncoder().encode($0.withoutTitles) }) else { continue }
+            codableDefaults[layout.key] = CodableDefault(string: String(data: data, encoding: .utf8))
+        }
         // An untouched material preference must still allow Glass on the first explicit blur enable.
         if !blurMaterial.hasSelection {
             codableDefaults.removeValue(forKey: blurMaterial.key)
